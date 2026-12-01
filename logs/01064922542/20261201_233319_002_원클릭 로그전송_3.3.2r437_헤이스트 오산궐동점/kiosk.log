@@ -1,0 +1,374 @@
+[2026-12-01 00:08:58.712] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782624310924035055 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 00:09:03.702] [info]  [TOSS RAW ORDER] orderId=782624310924035055, orderKey=키오-001_0fa0db2b-36c8-4ae5-b7cd-5d46ddd62c25, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}]}]
+[2026-12-01 00:09:03.704] [info]  [TOSS PAYMENT DETAILS] orderId=782624310924035055, details={"approvedNo":"28661794","approvedAt":"2026-12-01 00:09:41","paymentKey":"faZObkurFirHBppWppJja"}
+[2026-12-01 00:09:03.710] [info]  [TOSS ITEM RESOLVED] orderId=782624310924035055, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5000"],"step4":["COLD","120"]}
+[2026-12-01 00:10:02.059] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782624310924035055 bill=782624310924035055 menuCount=1
+[2026-12-01 03:14:29.257] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782670999911287335 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3200, paid=0, payments=0)
+[2026-12-01 03:14:32.234] [info]  [TOSS RAW ORDER] orderId=782670999911287335, orderKey=키오-002_054e8f81-ed0f-49aa-a4cc-328e4cc1b622, pluginVersion=v3.6.7-universal, totalPrice=3200, items=[{"name":"카페라떼","productNo":"18769093","category":"Coffee","count":1,"basePrice":3200,"optionPrice":0,"unitPrice":3200,"totalPrice":3200,"options":[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}]}]
+[2026-12-01 03:14:32.235] [info]  [TOSS PAYMENT DETAILS] orderId=782670999911287335, details={"approvedNo":"23200403","approvedAt":"2026-12-01 03:15:09","paymentKey":"wZ-QbL0RH-JQDlDzNs1Qe"}
+[2026-12-01 03:14:32.241] [info]  [TOSS ITEM RESOLVED] orderId=782670999911287335, item="카페라떼" (std="카페라떼", code=18769093) | rawOptions=[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}] ➔ resolved="HOT 카페라떼 (시그니처)" (GSH2001) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT_MILK","280"]}
+[2026-12-01 03:15:41.382] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782670999911287335 bill=782670999911287335 menuCount=1
+[2026-12-01 04:03:20.226] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-01 04:03:31.292] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 1건: 토스 미등록 1건[말차딸기라떼] · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-01 05:03:51.263] [info]  [TOSS RAW ORDER] orderId=782698515506017937, orderKey=키오-001_2b39c7cd-ecd6-48f2-870c-1f3b47d63783, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}]}]
+[2026-12-01 05:03:51.264] [info]  [TOSS PAYMENT DETAILS] orderId=782698515506017937, details={"approvedNo":"17209102","approvedAt":"2026-12-01 05:04:28","paymentKey":"01M8Q0Y0MM0NYWXMPDNVTGCK8E"}
+[2026-12-01 05:03:51.287] [info]  [TOSS ITEM RESOLVED] orderId=782698515506017937, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (시그니처)" (GSH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT","280"]}
+[2026-12-01 05:04:36.423] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782698515506017937 bill=782698515506017937 menuCount=1
+[2026-12-01 08:21:03.191] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782748147011429260 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 08:21:06.241] [info]  [TOSS RAW ORDER] orderId=782748147011429260, orderKey=키오-003_85d44e35-5cec-4437-9cf7-caa72294c7d3, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}]}]
+[2026-12-01 08:21:06.243] [info]  [TOSS PAYMENT DETAILS] orderId=782748147011429260, details={"approvedNo":"30025677","approvedAt":"2026-12-01 08:21:44","paymentKey":"3j0oLrkyz3HPKRZ3EcREs"}
+[2026-12-01 08:21:06.252] [info]  [TOSS ITEM RESOLVED] orderId=782748147011429260, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5000"],"step4":["COLD","120"]}
+[2026-12-01 08:21:45.598] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782748147011429260 bill=782748147011429260 menuCount=1
+[2026-12-01 08:23:49.182] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782748844343834457 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 08:23:53.187] [info]  [TOSS RAW ORDER] orderId=782748844343834457, orderKey=키오-004_b95131fb-1dbf-4f31-ae51-5c183fe28281, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"딥 아메리카노(딥리치)","productNo":"18769138","category":"딥리치","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}]}]
+[2026-12-01 08:23:53.189] [info]  [TOSS PAYMENT DETAILS] orderId=782748844343834457, details={"approvedNo":"30043553","approvedAt":"2026-12-01 08:24:30","paymentKey":"mCf1YECWyFRJg1DRIdP7b"}
+[2026-12-01 08:23:53.197] [info]  [TOSS ITEM RESOLVED] orderId=782748844343834457, item="딥 아메리카노(딥리치)" (std="아메리카노(딥리치)", code=18769138) | rawOptions=[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (딥리치)" (GDH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","61"],"step3":["HOT","280"]}
+[2026-12-01 08:24:42.021] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782748844343834457 bill=782748844343834457 menuCount=1
+[2026-12-01 09:47:00.693] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782769781898360787 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3500, paid=0, payments=0)
+[2026-12-01 09:47:12.792] [info]  [TOSS RAW ORDER] orderId=782769781898360787, orderKey=키오-005_213b1ffc-9eb6-43fa-8cf1-b42a19ce9406, pluginVersion=v3.6.7-universal, totalPrice=3500, items=[{"name":"말차라떼","productNo":"18769156","category":"생우유라떼","count":1,"basePrice":3500,"optionPrice":0,"unitPrice":3500,"totalPrice":3500,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}]}]
+[2026-12-01 09:47:12.793] [info]  [TOSS PAYMENT DETAILS] orderId=782769781898360787, details={"approvedNo":"72026157","approvedAt":"2026-12-01 09:47:51","paymentKey":"1-2yuUtB8W6AZ1V9bOEWQ"}
+[2026-12-01 09:47:12.800] [info]  [TOSS ITEM RESOLVED] orderId=782769781898360787, item="말차라떼" (std="말차라떼", code=18769156) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}] ➔ resolved="말차라떼" (GMI3008) steps={"step1":["CUP","ICE"],"step2":["ICE","5000"],"step3":["COLD_MILK","160"],"step4":["말차","40"]}
+[2026-12-01 09:47:49.891] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782769781898360787 bill=782769781898360787 menuCount=1
+[2026-12-01 09:49:44.697] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782770469739056995 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 09:49:48.759] [info]  [TOSS RAW ORDER] orderId=782770469739056995, orderKey=키오-006_328812b6-b943-49b2-90fa-7c65b234e778, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}]}]
+[2026-12-01 09:49:48.760] [info]  [TOSS PAYMENT DETAILS] orderId=782770469739056995, details={"approvedNo":"84026519","approvedAt":"2026-12-01 09:50:27","paymentKey":"56eEBR8uzKoIkG17WdF_L"}
+[2026-12-01 09:49:48.766] [info]  [TOSS ITEM RESOLVED] orderId=782770469739056995, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5000"],"step4":["COLD","120"]}
+[2026-12-01 09:50:27.280] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782770469739056995 bill=782770469739056995 menuCount=1
+[2026-12-01 11:19:34.728] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782793077297803842 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2164, paid=0, payments=0)
+[2026-12-01 11:19:39.897] [info]  [TOSS RAW ORDER] orderId=782793077297803842, orderKey=키오-007_e53b707b-cee3-49c5-b03f-b1f94244e150, pluginVersion=v3.6.7-universal, totalPrice=2164, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":300,"unitPrice":2300,"totalPrice":2300,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1},{"optionName":"설탕","optionCode":"1958069","price":300,"quantity":1}]}]
+[2026-12-01 11:19:39.899] [info]  [TOSS PAYMENT DETAILS] orderId=782793077297803842, details={"approvedNo":"84370014","approvedAt":"2026-12-01 11:20:18","paymentKey":"vaSowZUIPfCLUXWAVDG3a"}
+[2026-12-01 11:19:39.908] [info]  [TOSS ITEM RESOLVED] orderId=782793077297803842, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1},{"optionName":"설탕","optionCode":"1958069","price":300,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처) (설탕)" (GSI1007) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5000"],"step4":["COLD","100"],"step5":["설탕","20"]}
+[2026-12-01 11:20:23.860] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782793077297803842 bill=782793077297803842 menuCount=1
+[2026-12-01 11:35:05.668] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782796980013643654 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 11:35:16.747] [info]  [TOSS RAW ORDER] orderId=782796980013643654, orderKey=키오-008_d3a50d70-bbe9-4137-88fe-5faaf506a0dd, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}]}]
+[2026-12-01 11:35:16.749] [info]  [TOSS PAYMENT DETAILS] orderId=782796980013643654, details={"approvedNo":"25552924","approvedAt":"2026-12-01 11:35:54","paymentKey":"u81HEUNKKn2G7ttPckgfN"}
+[2026-12-01 11:35:16.756] [info]  [TOSS ITEM RESOLVED] orderId=782796980013643654, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (시그니처)" (GSH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT","280"]}
+[2026-12-01 11:36:12.979] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782796980013643654 bill=782796980013643654 menuCount=1
+[2026-12-01 16:19:34.749] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782868574811775451 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 16:19:38.812] [info]  [TOSS RAW ORDER] orderId=782868574811775451, orderKey=키오-009_54a3d3f4-ef17-4dba-a695-e414a0d7da48, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노","productNo":"18769083","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}]}]
+[2026-12-01 16:19:38.815] [info]  [TOSS PAYMENT DETAILS] orderId=782868574811775451, details={"approvedNo":"02101208","approvedAt":"2026-12-01 16:20:18","paymentKey":"n2KD_KtXm0PYF9wicT1Zz"}
+[2026-12-01 16:19:38.823] [info]  [TOSS ITEM RESOLVED] orderId=782868574811775451, item="아메리카노" (std="아메리카노", code=18769083) | rawOptions=[{"optionName":"HOT","optionCode":"1958063","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (시그니처)" (GSH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT","280"]}
+[2026-12-01 16:20:24.849] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782868574811775451 bill=782868574811775451 menuCount=1
+[2026-12-01 22:21:29.934] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=782959654467066533 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2000, paid=0, payments=0)
+[2026-12-01 22:21:32.945] [info]  [TOSS RAW ORDER] orderId=782959654467066533, orderKey=키오-010_3f5e2aff-cb81-4174-86e9-fda79829ded9, pluginVersion=v3.6.7-universal, totalPrice=2000, items=[{"name":"아메리카노(연하게)","productNo":"18772312","category":"Coffee","count":1,"basePrice":2000,"optionPrice":0,"unitPrice":2000,"totalPrice":2000,"options":[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}]}]
+[2026-12-01 22:21:32.947] [info]  [TOSS PAYMENT DETAILS] orderId=782959654467066533, details={"approvedNo":"28125838","approvedAt":"2026-12-01 22:22:11","paymentKey":"l7LiPM-2zNpusDTVt8-31"}
+[2026-12-01 22:21:32.954] [info]  [TOSS ITEM RESOLVED] orderId=782959654467066533, item="아메리카노(연하게)" (std="아메리카노(연하게)", code=18772312) | rawOptions=[{"optionName":"ICE","optionCode":"1958064","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처) (연하게)" (GSI1001) steps={"step1":["CUP","ICE"],"step2":["COFFEE",30],"step3":["ICE","6000"],"step4":["COLD","170"]}
+[2026-12-01 22:22:16.709] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=782959654467066533 bill=782959654467066533 menuCount=1
+[2026-12-01 22:48:26.167] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-01 22:48:38.865] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 1건: 토스 미등록 1건[말차딸기라떼] · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-01 22:48:54.981] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:48:54.983] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 22:48:54.983] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:48:54.984] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:48:55.002] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:48:57.716] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:48:57.727] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:48:57.728] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:48:57.729] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:48:57.730] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:00.362] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:49:00.364] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:49:00.365] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:49:00.366] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:49:00.367] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:49:00.368] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:49:00.368] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:49:01.056] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 69종 가격·메뉴명 동기화 완료
+[2026-12-01 22:49:01.218] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 69건 불러오기 완료!
+[2026-12-01 22:49:01.219] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 22:49:01.220] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:01.221] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:49:01.221] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:01.222] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:49:01.225] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 69개 중 실제 등록상품 69건 불러오기 완료 (사진누락 0건)
+[2026-12-01 22:49:01.948] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:49:43.448] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:49:43.450] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 22:49:43.451] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:49:43.453] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:49:43.472] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:49:44.809] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:49:44.825] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:44.828] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:49:44.830] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:49:44.834] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:47.126] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:49:47.129] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:49:47.129] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:49:47.137] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:49:47.138] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:49:47.140] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:49:47.142] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:49:47.548] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 69종 가격·메뉴명 동기화 완료
+[2026-12-01 22:49:47.623] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 69건 불러오기 완료!
+[2026-12-01 22:49:47.625] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 22:49:47.627] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:47.628] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:49:47.629] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:49:47.630] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:49:47.630] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 69개 중 실제 등록상품 69건 불러오기 완료 (사진누락 0건)
+[2026-12-01 22:49:50.706] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:49:59.836] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:49:59.836] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (① 토스 상품 동기화 (시럽·재고·노출·사진))
+[2026-12-01 22:49:59.837] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:49:59.838] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:50:00.188] [info]  [Toss Autopilot] [토스 중앙 금고] 최신 본사 인증 세션(v387) 동기화 완료
+[2026-12-01 22:50:00.207] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:50:01.745] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:50:01.759] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:01.763] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:50:01.765] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:50:01.769] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:02.320] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:50:02.323] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:50:02.324] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:50:02.357] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:50:02.358] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:02.358] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:50:02.359] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:02.883] [info]  [Toss Autopilot] [품절추적][토스엔진-입력] 매장=커피에반하다(오산궐동점)(mid=708856) | 릴리전달_자동품절(0종)=[] | 릴리전달_수동품절(0종)=[] | 명시적클릭(말차딸기라떼:ON_SALE) | 금고보존_수동품절(0종) | 구형오염정화(10종)=[바닐라라떼, 카페모카, 바닐라라떼(딥리치), 카페모카(딥리치), 군고구마초코라떼, 딸기초코라떼, 초코라떼, 말차초코라떼, 초코밀크티, 초코헤이즐넛라떼]
+[2026-12-01 22:50:02.974] [info]  [Toss Autopilot] [품절추적][토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건
+[2026-12-01 22:50:03.135] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 69종 가격·메뉴명 동기화 완료
+[2026-12-01 22:50:03.143] [info]  [Toss Autopilot] 📋 [커피에반하다(오산궐동점)] 총 69개 상품 포착 (수정 대상: 0개)
+[2026-12-01 22:50:03.144] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 기존 등록 상품은 이미 요건을 충족합니다! (수정 대상 0개 건너뜀)
+[2026-12-01 22:50:06.528] [info]  [Toss Autopilot] 💰 [점주 설정 판매가 1:1 직통 반영] '말차딸기라떼' ➔ 3,600원
+[2026-12-01 22:50:06.562] [info]  [Toss Autopilot] ⚡ [1차 초고속 API 직통 생성] [커피에반하다(오산궐동점)] 미등록 메뉴 1종 REST API 배치 생성 시작...
+[2026-12-01 22:50:06.895] [info]  [Toss Autopilot] ✅ [초고속API생성 1/1] '말차딸기라떼' (생우유라떼, 3600원, 제조사=말차딸기라떼, 사진캐시O) 즉시 등록 완료!
+[2026-12-01 22:50:06.896] [info]  [Toss Autopilot] ⚡ [1차 초고속 API 직통 생성 완료] 총 1종 0.33초 만에 생성 완료!
+[2026-12-01 22:50:08.467] [info]  [Toss Autopilot] 🔒 [커피에반하다(오산궐동점)] [관리자(1~15번)] 1페이지 고정 및 미노출·무옵션 보정 완료 (신규생성 0건 / 순번보정 12건 / 미노출보정 0건 / 옵션제거 0건 / 카테고리이동 0건)
+[2026-12-01 22:50:08.480] [info]  [Toss Autopilot] 🔧 [옵션 그룹 & 상품 연결 자동화] [커피에반하다(오산궐동점)] 4대 표준 옵션(컵/원두/농도/옵션) 노출(O) 및 연결 상품 동기화...
+[2026-12-01 22:50:09.831] [info]  [Toss Autopilot] 🔎 [옵션 API 점검 진단] {"href":"/b/798/home","status":[200,200,200],"errs":[],"synced":["원두","농도","옵션","컵"]}
+[2026-12-01 22:50:09.833] [info]  [Toss Autopilot] ⚡ [옵션 상품 연결 API 직통 정합] 총 1건의 옵션 연결/해제를 모달 없이 API로 즉시 완료했습니다!
+[2026-12-01 22:50:10.180] [info]  [Toss Autopilot] ⚡ [초고속 API 옵션 동기화 완료] 옵션 그룹 '컵' 즉시 정합 완료! (구분: 필수, 키오스크명: 컵, 선택지: HOT(HT), ICE(IC), 연결된 상품: 43개, 노출: O)
+[2026-12-01 22:50:10.197] [info]  [Toss Autopilot] ✅ 옵션 그룹 '원두' 정상 확인 (선택지: 2개, 코드: SD,DK, 연결된 상품: 0개, 노출: X)
+[2026-12-01 22:50:10.203] [info]  [Toss Autopilot] ✅ 옵션 그룹 '농도' 정상 확인 (선택지: 2개, 코드: LT,1S, 연결된 상품: 18개, 노출: O)
+[2026-12-01 22:50:10.214] [info]  [Toss Autopilot] ✅ 옵션 그룹 '옵션' 정상 확인 (선택지: 2개, 코드: SU,HZ, 연결된 상품: 2개, 노출: O)
+[2026-12-01 22:50:11.217] [info]  [Toss Autopilot] 🔒 [커피에반하다(오산궐동점)] 관리자/결제취소 카테고리 키오스크 노출 OFF(X) 자동 보정: [관리자]
+[2026-12-01 22:50:11.661] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 22:50:11.853] [info]  [Toss Autopilot] ✅ [2차 사진 누락 자동 검수] [커피에반하다(오산궐동점)] 이미지 누락 0건 (100% 정상 등록 확인 완료!)
+[2026-12-01 22:50:11.855] [info]  [Toss Autopilot] 🔍 [2차 무결점 1:1 전수검수 #1] [커피에반하다(오산궐동점)] 토스 실제 등록 카탈로그 재조회 및 6대 게이트 1:1 정합 대조 중...
+[2026-12-01 22:50:12.636] [info]  [Toss Autopilot] 🔍 [2차 무결점 전수 검증] 등록 누락 0건 · 미사용 잔존 0건 · 제조사 표준상품명 100% · 가격복원 100% 확인 완료!
+[2026-12-01 22:50:12.637] [info]  [Toss Autopilot] 🏆 [2차 무결점 1:1 전수검증 통과] [커피에반하다(오산궐동점)] 총 70종 등록 확인 (원격제어 [관리자]: 15종 · 누락 0건 무결점 통과!)
+[2026-12-01 22:50:12.708] [info]  [Toss Autopilot] 📡 [2단계 키오스크 반영 완료] [커피에반하다(오산궐동점)] 토스 키오스크 단말기 배포(deployments) 신호 전송 완료!
+[2026-12-01 22:50:12.890] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 22:50:12.902] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:12.903] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:50:12.903] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:12.904] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:50:12.992] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 0개 수정 / 1개 신규추가 (2차 무결점 검증 통과)
+[2026-12-01 22:50:13.529] [info]  [Toss Autopilot] [토스POS 무재시작 유지] 키오스크 배포 및 로컬 캐시 반영 완료
+[2026-12-01 22:50:13.531] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:50:14.655] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:50:14.655] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 22:50:14.656] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:50:14.656] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:50:14.672] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:50:16.492] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:50:16.493] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:16.493] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:50:16.494] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:50:16.495] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:18.756] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:50:18.759] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:50:18.761] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:50:18.777] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:50:18.779] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:18.782] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:50:18.783] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:19.346] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 22:50:19.431] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 70건 불러오기 완료!
+[2026-12-01 22:50:19.432] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 22:50:19.432] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:19.433] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:50:19.435] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:19.438] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:50:19.440] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 실제 등록상품 70건 불러오기 완료 (사진누락 0건)
+[2026-12-01 22:50:20.563] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:50:48.698] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:50:48.701] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 22:50:48.703] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:50:48.704] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:50:48.720] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:50:49.432] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:50:49.442] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:49.443] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:50:49.444] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:50:49.444] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:51.513] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:50:51.518] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:50:51.519] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:50:51.531] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:50:51.533] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:51.534] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:50:51.536] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:50:51.878] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 22:50:51.943] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 70건 불러오기 완료!
+[2026-12-01 22:50:51.943] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 22:50:51.944] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:51.944] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:50:51.944] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:50:51.945] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:50:51.945] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 실제 등록상품 70건 불러오기 완료 (사진누락 0건)
+[2026-12-01 22:51:02.675] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:51:39.087] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:51:39.088] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 22:51:39.089] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 22:51:39.090] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 22:51:39.108] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 22:51:40.261] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 22:51:40.281] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:51:40.288] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 22:51:40.289] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 22:51:40.290] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:51:42.430] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 22:51:42.433] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 22:51:42.437] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 22:51:42.455] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 22:51:42.457] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:51:42.457] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 22:51:42.458] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 22:51:42.997] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 22:51:43.065] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 70건 불러오기 완료!
+[2026-12-01 22:51:43.066] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 22:51:43.070] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:51:43.071] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 22:51:43.072] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 22:51:43.073] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 22:51:43.074] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 실제 등록상품 70건 불러오기 완료 (사진누락 0건)
+[2026-12-01 22:51:49.157] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 22:52:49.254] [info]  [TOSS PLUGIN HEARTBEAT] pluginVersion=v3.6.7-universal, storeNo=
+[2026-12-01 23:05:57.677] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-01 23:06:10.137] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 3건: 토스 미등록 3건[딸기초코라떼, 레몬딸기에이드, 레몬얼그레이티] · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-01 23:07:42.002] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:07:42.004] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 23:07:42.005] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 23:07:42.006] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:07:42.023] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 23:07:43.867] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 23:07:43.900] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:07:43.901] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 23:07:43.902] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 23:07:43.902] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:07:46.025] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 23:07:46.038] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 23:07:46.039] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 23:07:46.044] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 23:07:46.045] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:07:46.047] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 23:07:46.048] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:07:46.698] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 23:07:46.755] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 70건 불러오기 완료!
+[2026-12-01 23:07:46.756] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 23:07:46.757] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:07:46.757] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 23:07:46.758] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:07:46.758] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 23:07:46.758] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 실제 등록상품 70건 불러오기 완료 (사진누락 0건)
+[2026-12-01 23:07:48.206] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 23:31:07.174] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-01 23:31:19.213] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 3건: 토스 미등록 3건[딸기초코라떼, 레몬딸기에이드, 레몬얼그레이티] · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-01 23:31:24.770] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:31:24.772] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 23:31:24.773] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 23:31:24.775] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:31:24.802] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 23:31:26.559] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 23:31:26.595] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:26.610] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 23:31:26.611] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 23:31:26.612] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:28.677] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 23:31:28.679] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 23:31:28.679] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 23:31:28.680] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 23:31:28.681] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:31:28.681] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 23:31:28.682] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:31:29.346] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 23:31:29.431] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 70건 불러오기 완료!
+[2026-12-01 23:31:29.432] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 23:31:29.439] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:29.442] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 23:31:29.442] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:29.443] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 23:31:29.444] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 70개 중 실제 등록상품 70건 불러오기 완료 (사진누락 0건)
+[2026-12-01 23:31:32.736] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 23:31:46.541] [info]  [Toss Autopilot] 📦 [점주 확정 역동기화:시럽/품절 상태] 토스 키오스크(2종) 기준으로 단말기 DB를 1:1 갱신했습니다.
+[2026-12-01 23:31:47.426] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:31:47.427] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (① 토스 상품 동기화 (시럽·재고·노출·사진))
+[2026-12-01 23:31:47.427] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 23:31:47.428] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:31:47.883] [info]  [Toss Autopilot] [토스 중앙 금고] 최신 본사 인증 세션(v389) 동기화 완료
+[2026-12-01 23:31:47.900] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 23:31:49.348] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 23:31:49.352] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:49.353] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 23:31:49.354] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 23:31:49.355] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:31:49.854] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 23:31:49.860] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 23:31:49.863] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 23:31:49.916] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 23:31:49.917] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:31:49.918] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 23:31:49.919] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:31:50.503] [info]  [Toss Autopilot] [품절추적][토스엔진-입력] 매장=커피에반하다(오산궐동점)(mid=708856) | 릴리전달_자동품절(0종)=[] | 릴리전달_수동품절(0종)=[] | 명시적클릭(딸기초코라떼:ON_SALE, 레몬딸기에이드:ON_SALE, 레몬얼그레이티:ON_SALE) | 금고보존_수동품절(0종) | 구형오염정화(10종)=[바닐라라떼, 카페모카, 바닐라라떼(딥리치), 카페모카(딥리치), 군고구마초코라떼, 딸기초코라떼, 초코라떼, 말차초코라떼, 초코밀크티, 초코헤이즐넛라떼]
+[2026-12-01 23:31:51.265] [info]  [Toss Autopilot] [품절추적][토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(1건) | 로컬키오스크캐시(7050)=미연결(DAEMON_UNREACHABLE) | 최종변경=1건
+[2026-12-01 23:31:51.268] [info]  [Toss Autopilot] 👁️ [커피에반하다(오산궐동점)] '딸기초코라떼' 키오스크 노출 동기화 완료: 미노출(X) ➔ 노출(O)
+[2026-12-01 23:31:51.446] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 70종 가격·메뉴명 동기화 완료
+[2026-12-01 23:31:51.450] [info]  [Toss Autopilot] 📋 [커피에반하다(오산궐동점)] 총 70개 상품 포착 (수정 대상: 0개)
+[2026-12-01 23:31:51.452] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 본사 대시보드(/b/798) Direct REST API 초고속 직통 반영 완료 (1건 즉시 반영, 추가 UI 수정 대상 0개)
+[2026-12-01 23:31:55.101] [info]  [Toss Autopilot] 💰 [점주 설정 판매가 1:1 직통 반영] '레몬딸기에이드' ➔ 3,000원
+[2026-12-01 23:31:55.105] [info]  [Toss Autopilot] 💰 [점주 설정 판매가 1:1 직통 반영] '레몬얼그레이티' ➔ 3,500원
+[2026-12-01 23:31:55.116] [info]  [Toss Autopilot] ⚡ [1차 초고속 API 직통 생성] [커피에반하다(오산궐동점)] 미등록 메뉴 2종 REST API 배치 생성 시작...
+[2026-12-01 23:31:55.730] [info]  [Toss Autopilot] ✅ [초고속API생성 1/2] '레몬딸기에이드' (에이드, 3000원, 제조사=레몬딸기에이드, 사진캐시O) 즉시 등록 완료!
+[2026-12-01 23:31:55.731] [info]  [Toss Autopilot] ✅ [초고속API생성 2/2] '레몬얼그레이티' (티, 3500원, 제조사=레몬얼그레이티, 사진캐시O) 즉시 등록 완료!
+[2026-12-01 23:31:55.732] [info]  [Toss Autopilot] ⚡ [1차 초고속 API 직통 생성 완료] 총 2종 0.57초 만에 생성 완료!
+[2026-12-01 23:31:56.123] [info]  [Toss Autopilot] 🔧 [옵션 그룹 & 상품 연결 자동화] [커피에반하다(오산궐동점)] 4대 표준 옵션(컵/원두/농도/옵션) 노출(O) 및 연결 상품 동기화...
+[2026-12-01 23:31:57.440] [info]  [Toss Autopilot] 🔎 [옵션 API 점검 진단] {"href":"/b/798/home","status":[200,200,200],"errs":[],"synced":["원두","농도","옵션","컵"]}
+[2026-12-01 23:31:57.442] [info]  [Toss Autopilot] ⚡ [옵션 상품 연결 API 직통 정합] 총 1건의 옵션 연결/해제를 모달 없이 API로 즉시 완료했습니다!
+[2026-12-01 23:31:57.459] [info]  [Toss Autopilot] ✅ 옵션 그룹 '컵' 정상 확인 (선택지: 2개, 코드: HT,IC, 연결된 상품: 44개, 노출: O)
+[2026-12-01 23:31:57.480] [info]  [Toss Autopilot] ✅ 옵션 그룹 '원두' 정상 확인 (선택지: 2개, 코드: SD,DK, 연결된 상품: 0개, 노출: X)
+[2026-12-01 23:31:57.493] [info]  [Toss Autopilot] ✅ 옵션 그룹 '농도' 정상 확인 (선택지: 2개, 코드: LT,1S, 연결된 상품: 18개, 노출: O)
+[2026-12-01 23:31:57.522] [info]  [Toss Autopilot] ✅ 옵션 그룹 '옵션' 정상 확인 (선택지: 2개, 코드: SU,HZ, 연결된 상품: 2개, 노출: O)
+[2026-12-01 23:31:58.910] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 72종 가격·메뉴명 동기화 완료
+[2026-12-01 23:31:59.130] [info]  [Toss Autopilot] ✅ [2차 사진 누락 자동 검수] [커피에반하다(오산궐동점)] 이미지 누락 0건 (100% 정상 등록 확인 완료!)
+[2026-12-01 23:31:59.135] [info]  [Toss Autopilot] 🔍 [2차 무결점 1:1 전수검수 #1] [커피에반하다(오산궐동점)] 토스 실제 등록 카탈로그 재조회 및 6대 게이트 1:1 정합 대조 중...
+[2026-12-01 23:31:59.909] [info]  [Toss Autopilot] 🔍 [2차 무결점 전수 검증] 등록 누락 0건 · 미사용 잔존 0건 · 제조사 표준상품명 100% · 가격복원 100% 확인 완료!
+[2026-12-01 23:31:59.911] [info]  [Toss Autopilot] 🏆 [2차 무결점 1:1 전수검증 통과] [커피에반하다(오산궐동점)] 총 72종 등록 확인 (원격제어 [관리자]: 15종 · 누락 0건 무결점 통과!)
+[2026-12-01 23:31:59.988] [info]  [Toss Autopilot] 📡 [2단계 키오스크 반영 완료] [커피에반하다(오산궐동점)] 토스 키오스크 단말기 배포(deployments) 신호 전송 완료!
+[2026-12-01 23:32:00.193] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 72종 가격·메뉴명 동기화 완료
+[2026-12-01 23:32:00.194] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:00.195] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 23:32:00.195] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:00.196] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 23:32:00.264] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 72개 중 1개 수정 / 2개 신규추가 (2차 무결점 검증 통과)
+[2026-12-01 23:32:00.880] [info]  [Toss Autopilot] [토스POS 무재시작 유지] 키오스크 배포 및 로컬 캐시 반영 완료
+[2026-12-01 23:32:00.882] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 23:32:02.314] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:32:02.317] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-01 23:32:02.319] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-01 23:32:02.320] [info]  [Toss Autopilot] ======================================================================
+[2026-12-01 23:32:02.339] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 릴리 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-01 23:32:04.111] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-01 23:32:04.116] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:04.116] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 오산궐동점 (도연태) 실행 시작
+[2026-12-01 23:32:04.117] [info]  [Toss Autopilot] 📱 대시보드: 01064922542 / 개발자 이메일: dcslove1189@naver.com
+[2026-12-01 23:32:04.119] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:06.432] [info]  [Toss Autopilot] ⚡ [본사(/b/798) Pure-HTTP 직통 모드] "커피에반하다(오산궐동점)" (#708856) — 로컬(:7050) 미응답(LOCAL_POS_UNREACHABLE) 상태에서 무브라우저 순수 HTTP로 동기화합니다.
+[2026-12-01 23:32:06.449] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "커피에반하다(오산궐동점)" (#708856)
+[2026-12-01 23:32:06.451] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-01 23:32:06.467] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EPISODE LILLY\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-01 23:32:06.468] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:32:06.469] [info]  [Toss Autopilot] 🏬 [1/1] "커피에반하다(오산궐동점)" (#708856) 매장 작업 시작...
+[2026-12-01 23:32:06.470] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-01 23:32:07.016] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 커피에반하다(오산궐동점) — 총 72종 가격·메뉴명 동기화 완료
+[2026-12-01 23:32:07.084] [info]  [Toss Autopilot] ✅ [커피에반하다(오산궐동점)] 토스 키오스크 실제 등록 상품 총 72건 불러오기 완료!
+[2026-12-01 23:32:07.085] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-01 23:32:07.085] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:07.086] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-01 23:32:07.086] [info]  [Toss Autopilot] ================================================================================
+[2026-12-01 23:32:07.087] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-01 23:32:07.087] [info]  [Toss Autopilot] • [매장 1] 커피에반하다(오산궐동점) (#708856): 총 72개 중 실제 등록상품 72건 불러오기 완료 (사진누락 0건)
+[2026-12-01 23:32:11.446] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-01 23:32:23.808] [info]  [Toss Autopilot] 📦 [점주 확정 역동기화:시럽/품절 상태] 토스 키오스크(2종) 기준으로 단말기 DB를 1:1 갱신했습니다.
