@@ -1,0 +1,650 @@
+{
+  "storeNo": "010-7477-9363-2",
+  "storeName": "헤이스트 김포걸포점",
+  "reportedSymptom": "원클릭 로그전송",
+  "clientVersion": "3.3.2r439",
+  "uploadedAt": "2026-12-02T23:22:29.396Z",
+  "diagnostics": {
+    "os": {
+      "platform": "win32",
+      "release": "10.0.19045",
+      "arch": "x64",
+      "totalMem": "7.45 GB",
+      "freeMem": "1.34 GB"
+    },
+    "db": {
+      "haste": "ok",
+      "lilly": "ok"
+    },
+    "license": {
+      "state": "approved",
+      "storeGrade": "운영위원회",
+      "expireDate": "2026-12-18",
+      "lastSuccessfulVerifiedAt": 1796238983946
+    },
+    "serialports": [
+      {
+        "name": "board1",
+        "port": "COM6",
+        "connected": true
+      }
+    ],
+    "wmfStatus": {
+      "machineName": "WMF",
+      "connected": false,
+      "lastActive": "2026.12.03 08:21:35",
+      "isWmfRebooting": false,
+      "tempWaterBoiler": 96,
+      "pressureSteamBoiler": null,
+      "milkTemp": "4",
+      "apiVersion": 40501,
+      "productName": "5000S+"
+    },
+    "tossPluginVersion": "v3.6.7-universal",
+    "tossPluginInstalledVersion": "3.6.7",
+    "syrupBoardAudit": {
+      "totalCount": 12,
+      "isSingleBoard": true,
+      "hasBoardPinmapMismatch": false,
+      "syrupBoardFaultReason": "",
+      "boardDisconnectedSyrups": [],
+      "isAllFresh": false,
+      "isAllOk": true,
+      "hasFault": false,
+      "faultCount": 0,
+      "faultItems": [],
+      "timeFallbackSlots": [],
+      "lastAutoSoldOutReport": {
+        "syrupName": "초코",
+        "isFaulted": false,
+        "affectedMenus": [
+          "카페모카",
+          "딸기초코라떼",
+          "말차초코라떼",
+          "초코라떼",
+          "초코헤이즐넛라떼",
+          "우베초코라떼"
+        ],
+        "phase": "DONE",
+        "reason": "토스 키오스크 판매중 복구 완료",
+        "updatedAt": 1796169726318
+      },
+      "flowDiscrepancy": {
+        "totalActiveSlots": 12,
+        "maxSlots": 12,
+        "isSingleBoard": true,
+        "measuredCount": 12,
+        "discrepancyCount": 2,
+        "pulseDiscrepancyCount": 2,
+        "ratioUnsettledCount": 0,
+        "items": [
+          {
+            "slotNo": 9,
+            "protocol": "SIRUP9",
+            "syrupName": "오미자",
+            "ratio": 0.83,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 40,
+            "goalPulses": 33,
+            "actualPulses": 41,
+            "estimatedPhysicalMl": 49.4,
+            "pulseDiffPct": 24,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796195418429,
+            "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+            "shortBadgeText": "오미자 +24%"
+          },
+          {
+            "slotNo": 12,
+            "protocol": "SIRUP12",
+            "syrupName": "헤이즐넛",
+            "ratio": 0.65,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 20,
+            "goalPulses": 13,
+            "actualPulses": 16,
+            "estimatedPhysicalMl": 24.6,
+            "pulseDiffPct": 23,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796198034833,
+            "detailText": "12번 [헤이즐넛] 레시피 20ml (목표 13펄스 ↔ 유량계 실측 16펄스, +23%)",
+            "shortBadgeText": "헤이즐넛 +23%"
+          }
+        ],
+        "worstItem": {
+          "slotNo": 9,
+          "protocol": "SIRUP9",
+          "syrupName": "오미자",
+          "ratio": 0.83,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 40,
+          "goalPulses": 33,
+          "actualPulses": 41,
+          "estimatedPhysicalMl": 49.4,
+          "pulseDiffPct": 24,
+          "physicalMlDiffPct": 23,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1796195418429,
+          "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+          "shortBadgeText": "오미자 +24%"
+        },
+        "lastMeasuredAt": 1796231464062,
+        "summaryText": "12종 시럽 중 2구(9번 오미자, 12번 헤이즐넛) 유량계 실측 오차 감지"
+      },
+      "flowDiscrepancyCount": 2,
+      "flowDiscrepancyItems": [
+        {
+          "slotNo": 9,
+          "protocol": "SIRUP9",
+          "syrupName": "오미자",
+          "ratio": 0.83,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 40,
+          "goalPulses": 33,
+          "actualPulses": 41,
+          "estimatedPhysicalMl": 49.4,
+          "pulseDiffPct": 24,
+          "physicalMlDiffPct": 23,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1796195418429,
+          "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+          "shortBadgeText": "오미자 +24%"
+        },
+        {
+          "slotNo": 12,
+          "protocol": "SIRUP12",
+          "syrupName": "헤이즐넛",
+          "ratio": 0.65,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 20,
+          "goalPulses": 13,
+          "actualPulses": 16,
+          "estimatedPhysicalMl": 24.6,
+          "pulseDiffPct": 23,
+          "physicalMlDiffPct": 23,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1796198034833,
+          "detailText": "12번 [헤이즐넛] 레시피 20ml (목표 13펄스 ↔ 유량계 실측 16펄스, +23%)",
+          "shortBadgeText": "헤이즐넛 +23%"
+        }
+      ],
+      "stagnantCount": 9,
+      "stagnantItems": [
+        {
+          "name": "초코",
+          "elapsedHours": 14
+        },
+        {
+          "name": "카라멜",
+          "elapsedHours": 15
+        },
+        {
+          "name": "말차",
+          "elapsedHours": 69
+        },
+        {
+          "name": "바닐라",
+          "elapsedHours": 15
+        },
+        {
+          "name": "자두",
+          "elapsedHours": 69
+        },
+        {
+          "name": "오미자",
+          "elapsedHours": 16
+        },
+        {
+          "name": "오렌지",
+          "elapsedHours": 69
+        },
+        {
+          "name": "딸기",
+          "elapsedHours": 14
+        },
+        {
+          "name": "헤이즐넛",
+          "elapsedHours": 15
+        }
+      ],
+      "activeCount": 12,
+      "list": [
+        {
+          "slotNo": 1,
+          "name": "초코",
+          "protocol": "SIRUP1",
+          "valveMotor": "sirub1Pump",
+          "flowSensor": "sirub1FlowSensor",
+          "lastDispensedAt": 1796200087491,
+          "elapsedHours": 14,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 2,
+          "name": "카라멜",
+          "protocol": "SIRUP2",
+          "valveMotor": "sirub2Pump",
+          "flowSensor": "sirub2FlowSensor",
+          "lastDispensedAt": 1796198036500,
+          "elapsedHours": 15,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 3,
+          "name": "홍차",
+          "protocol": "SIRUP3",
+          "valveMotor": "sirub3Pump",
+          "flowSensor": "sirub3FlowSensor",
+          "lastDispensedAt": 1796231443310,
+          "elapsedHours": 6,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 4,
+          "name": "말차",
+          "protocol": "SIRUP4",
+          "valveMotor": "sirub4Pump",
+          "flowSensor": "sirub4FlowSensor",
+          "lastDispensedAt": 1796002850372,
+          "elapsedHours": 69,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 5,
+          "name": "바닐라",
+          "protocol": "SIRUP5",
+          "valveMotor": "sirub5Pump",
+          "flowSensor": "sirub5FlowSensor",
+          "lastDispensedAt": 1796198038591,
+          "elapsedHours": 15,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 6,
+          "name": "우베",
+          "protocol": "SIRUP6",
+          "valveMotor": "sirub6Pump",
+          "flowSensor": "sirub6FlowSensor",
+          "lastDispensedAt": 1796215988933,
+          "elapsedHours": 10,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 7,
+          "name": "자두",
+          "protocol": "SIRUP7",
+          "valveMotor": "sirub7Pump",
+          "flowSensor": "sirub7FlowSensor",
+          "lastDispensedAt": 1796002853536,
+          "elapsedHours": 69,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 8,
+          "name": "자몽",
+          "protocol": "SIRUP8",
+          "valveMotor": "sirub8Pump",
+          "flowSensor": "sirub8FlowSensor",
+          "lastDispensedAt": 1796231464058,
+          "elapsedHours": 6,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 9,
+          "name": "오미자",
+          "protocol": "SIRUP9",
+          "valveMotor": "sirub9Pump",
+          "flowSensor": "sirub9FlowSensor",
+          "lastDispensedAt": 1796195418424,
+          "elapsedHours": 16,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false,
+          "flowDiscrepancy": {
+            "slotNo": 9,
+            "protocol": "SIRUP9",
+            "syrupName": "오미자",
+            "ratio": 0.83,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 40,
+            "goalPulses": 33,
+            "actualPulses": 41,
+            "estimatedPhysicalMl": 49.4,
+            "pulseDiffPct": 24,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796195418429,
+            "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+            "shortBadgeText": "오미자 +24%"
+          }
+        },
+        {
+          "slotNo": 10,
+          "name": "오렌지",
+          "protocol": "SIRUP10",
+          "valveMotor": "sirub10Pump",
+          "flowSensor": "sirub10FlowSensor",
+          "lastDispensedAt": 1796002855551,
+          "elapsedHours": 69,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 11,
+          "name": "딸기",
+          "protocol": "SIRUP11",
+          "valveMotor": "sirub11Pump",
+          "flowSensor": "sirub11FlowSensor",
+          "lastDispensedAt": 1796200231457,
+          "elapsedHours": 14,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 12,
+          "name": "헤이즐넛",
+          "protocol": "SIRUP12",
+          "valveMotor": "sirub12Pump",
+          "flowSensor": "sirub12FlowSensor",
+          "lastDispensedAt": 1796198034828,
+          "elapsedHours": 15,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false,
+          "flowDiscrepancy": {
+            "slotNo": 12,
+            "protocol": "SIRUP12",
+            "syrupName": "헤이즐넛",
+            "ratio": 0.65,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 20,
+            "goalPulses": 13,
+            "actualPulses": 16,
+            "estimatedPhysicalMl": 24.6,
+            "pulseDiffPct": 23,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796198034833,
+            "detailText": "12번 [헤이즐넛] 레시피 20ml (목표 13펄스 ↔ 유량계 실측 16펄스, +23%)",
+            "shortBadgeText": "헤이즐넛 +23%"
+          }
+        }
+      ]
+    },
+    "storePricingAndCatalogAudit": {
+      "storeEnv": {
+        "cupSize": "MIX_MV_ICE_G_HOT",
+        "pricingTier": "LOW_COST",
+        "useBeanOption": false,
+        "hopper1": "S",
+        "hopper2": "N",
+        "syrupBoardCount": "BOARD_1",
+        "machineType": "LILLY",
+        "lightOptionPriceDelta": -200,
+        "tossRestartAfterSync": false
+      },
+      "customPricesCount": 75,
+      "customPricesSample": {
+        "아메리카노 (디카페인)": 3000,
+        "아메리카노 (시그니처) (연하게)": 2000,
+        "아메리카노 (디카페인) (연하게)": 3000,
+        "카페라떼 (디카페인)": 3700,
+        "허쉬 초코쿠키": 1000,
+        "헤이즐넛아메리카노": 3000,
+        "유기농 요미요미": 2000,
+        "아메리카노(연하게)": 2000,
+        "말차라떼": 3200,
+        "바닐라라떼 (디카페인)": 4200,
+        "더블아샷추(제로슈가)(디카페인)": 4100,
+        "아샷추(제로슈가)(디카페인)": 3600,
+        "MNI9378": 3600,
+        "MNI9379": 4100,
+        "MNI9381": 3800,
+        "피치오렌지자몽블랙티": 3800,
+        "ICE 말차라떼": 3500,
+        "MMI3008": 3200,
+        "HOT 말차라떼 (초코)": 3500,
+        "HOT 말차라떼": 3200,
+        "GMH3008": 3200,
+        "MMI9008": 3200,
+        "GMH9008": 3200,
+        "GMH9003": 3500,
+        "HOT 우베라떼": 3200,
+        "GMH9031": 3200,
+        "HOT 자두차": 3000,
+        "GTH5012": 3000,
+        "ICE 오미자에이드(제로슈가)": 3200,
+        "ICE 오미자차(제로슈가)": 3300,
+        "HOT 딸기슈크림라떼": 3200,
+        "GMH9022": 3200,
+        "딸기밀크티": 4100,
+        "MTI9005": 4100,
+        "딸기티": 3000,
+        "MTI9006": 3000,
+        "GMH9002": 3500,
+        "ICE 딸기밀크티": 4100,
+        "MTI5005": 4100,
+        "ICE 딸기티": 3000
+      },
+      "activeMenuCount": {
+        "total": 588,
+        "customized": 45
+      },
+      "lastFetchedTossCatalog": {
+        "fetchedAt": "2026-12-02T02:41:29.721Z",
+        "storeName": "헤이스트 김포걸포점",
+        "mid": "732367",
+        "itemCount": 106
+      }
+    },
+    "recentFaults": {
+      "totalFaultCount": 4,
+      "todayFaultCount": 4,
+      "yesterdayFaultCount": 0,
+      "incidentCount": 1,
+      "primaryPartLabel": "커피머신",
+      "primarySymptom": "[HOT_카페라떼_(시그니처)] 제조 중 커피머신(WMF) 원두 샷·우유 추출 응답 타임아웃이 감지되었습니다.",
+      "primaryInspectGuide": "커피머신(WMF) 화면의 원두·커피박(찌꺼기통)·세척 알림과 랜선 연결을 확인하고 [상태] 화면에서 커피머신 [재연결]을 눌러주세요.",
+      "primaryActionUrl": "/live",
+      "primaryActionLabel": "커피머신 점검",
+      "incidents": [
+        {
+          "key": "coffee:wmf",
+          "domain": "coffee",
+          "partLabel": "커피머신",
+          "symptom": "[HOT_카페라떼_(시그니처)] 제조 중 커피머신(WMF) 원두 샷·우유 추출 응답 타임아웃이 감지되었습니다.",
+          "inspectGuide": "커피머신(WMF) 화면의 원두·커피박(찌꺼기통)·세척 알림과 랜선 연결을 확인하고 [상태] 화면에서 커피머신 [재연결]을 눌러주세요.",
+          "lastOccurredAt": 1796253700755,
+          "lastTimeText": "08:21",
+          "actionUrl": "/live",
+          "actionLabel": "커피머신 점검",
+          "count": 4
+        }
+      ],
+      "scannedAt": 1796253700924,
+      "systemHealth": {
+        "rssMb": 157.2,
+        "heapUsedMb": 30.3,
+        "heapTotalMb": 40.3,
+        "dbLatencyMs": 0.2,
+        "status": "OPTIMAL"
+      },
+      "wmfCleaningSummary": {
+        "isCleaningNow": false,
+        "isSystemCleaningNow": false,
+        "todayCleaningCount": 8,
+        "lastCleaningAt": 1796252004569,
+        "lastCleaningTimeText": "07:53",
+        "lastSystemCleanAt": "2026-12-02T02:41:27.902Z",
+        "lastSystemCleanMs": 1796179287902,
+        "lastSystemCleanTimeText": "12/02 11:41",
+        "hoursSinceLastSystemClean": 20,
+        "cleaningWarningStatus": "OK",
+        "recent3dRebootCount": 0,
+        "recent3dFailedDrinkCount": 0,
+        "recent3dReboots": [],
+        "cleaningLabel": "오늘 자동 세척·린싱 8회 정상 완료 (최근 07:53) · 장애 집계 제외"
+      },
+      "unifiedTriage": {
+        "category": "HARDWARE_DISCONNECTED",
+        "title": "음료 제조 단계를 확인해 주세요",
+        "rootCause": "음료 제조 중 이상 신호가 감지되었습니다 ([HOT_카페라떼_(시그니처)] 제조 중 커피머신(WMF) 원두 샷·우유 추출 응답 타임아웃이 감지되었습니다.).",
+        "actionGuide": "릴리 화면 [상태]에서 보드 및 커피머신 연결 상태를 확인해 주세요.",
+        "severity": "WARNING",
+        "isSoftwareBug": false,
+        "analyzedAt": "2026-12-02T23:21:41.237Z",
+        "intelligenceVersion": "v3.3.2r439-AI-LV31"
+      },
+      "flowDiscrepancyReport": {
+        "totalActiveSlots": 12,
+        "maxSlots": 12,
+        "isSingleBoard": true,
+        "measuredCount": 12,
+        "discrepancyCount": 2,
+        "pulseDiscrepancyCount": 2,
+        "ratioUnsettledCount": 0,
+        "items": [
+          {
+            "slotNo": 9,
+            "protocol": "SIRUP9",
+            "syrupName": "오미자",
+            "ratio": 0.83,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 40,
+            "goalPulses": 33,
+            "actualPulses": 41,
+            "estimatedPhysicalMl": 49.4,
+            "pulseDiffPct": 24,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796195418429,
+            "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+            "shortBadgeText": "오미자 +24%"
+          },
+          {
+            "slotNo": 12,
+            "protocol": "SIRUP12",
+            "syrupName": "헤이즐넛",
+            "ratio": 0.65,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 20,
+            "goalPulses": 13,
+            "actualPulses": 16,
+            "estimatedPhysicalMl": 24.6,
+            "pulseDiffPct": 23,
+            "physicalMlDiffPct": 23,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1796198034833,
+            "detailText": "12번 [헤이즐넛] 레시피 20ml (목표 13펄스 ↔ 유량계 실측 16펄스, +23%)",
+            "shortBadgeText": "헤이즐넛 +23%"
+          }
+        ],
+        "worstItem": {
+          "slotNo": 9,
+          "protocol": "SIRUP9",
+          "syrupName": "오미자",
+          "ratio": 0.83,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 40,
+          "goalPulses": 33,
+          "actualPulses": 41,
+          "estimatedPhysicalMl": 49.4,
+          "pulseDiffPct": 24,
+          "physicalMlDiffPct": 23,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1796195418429,
+          "detailText": "9번 [오미자] 레시피 40ml (목표 33펄스 ↔ 유량계 실측 41펄스, +24%)",
+          "shortBadgeText": "오미자 +24%"
+        },
+        "lastMeasuredAt": 1796231464062,
+        "summaryText": "12종 시럽 중 2구(9번 오미자, 12번 헤이즐넛) 유량계 실측 오차 감지"
+      },
+      "freshFlushNoticeNames": []
+    },
+    "orderComparison": {
+      "reportedSymptom": "원클릭 로그전송"
+    },
+    "aiTriageReport": {
+      "category": "NORMAL_INSPECT",
+      "title": "기기 정상 작동 중 · 최근 주문(08:21:17 '카페라떼') 정상 제조 완료",
+      "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · HOT, 샷추가)과 머신 레시피('HOT 아메리카노 (시그니처) (샷추가)')가 정상 일치합니다. (최근 주문 08:21:17 정상 제조 완료)\n[2단계 기기 진단] 커피머신 및 보드 에러 없이 정상 작동 중입니다.",
+      "actionGuide": "별도 조치가 필요 없습니다.",
+      "severity": "HEALTHY",
+      "isSoftwareBug": false,
+      "analyzedAt": "2026-12-02T23:22:14.727Z",
+      "intelligenceVersion": "v3.3.2r439-AI-LV31",
+      "details": {
+        "tossPluginVersion": "v3.6.7-universal",
+        "isPluginOutdated": false,
+        "tossPluginInstalledVersion": "3.6.7",
+        "needsTossPosRestart": false
+      }
+    }
+  },
+  "aiTriage": {
+    "category": "NORMAL_INSPECT",
+    "title": "기기 정상 작동 중 · 최근 주문(08:21:17 '카페라떼') 정상 제조 완료",
+    "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · HOT, 샷추가)과 머신 레시피('HOT 아메리카노 (시그니처) (샷추가)')가 정상 일치합니다. (최근 주문 08:21:17 정상 제조 완료)\n[2단계 기기 진단] 커피머신 및 보드 에러 없이 정상 작동 중입니다.",
+    "actionGuide": "별도 조치가 필요 없습니다.",
+    "severity": "HEALTHY",
+    "isSoftwareBug": false,
+    "analyzedAt": "2026-12-02T23:22:29.415Z",
+    "intelligenceVersion": "v3.3.2r439-AI-LV31",
+    "details": {
+      "tossPluginVersion": "v3.6.7-universal",
+      "isPluginOutdated": false,
+      "tossPluginInstalledVersion": "3.6.7",
+      "needsTossPosRestart": false
+    }
+  }
+}
