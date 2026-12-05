@@ -1,0 +1,23 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "컵 디스펜서에서 컵이 추출되지 않았습니다 [Step 2 컵 투하 실패] ('바닐라라떼(HOT, 딥리치)' 주문 ➔ 'HOT 바닐라라떼 (딥리치)' 레시피 정상 확인)",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('바닐라라떼' · HOT, 딥리치)과 머신 레시피('HOT 바닐라라떼 (딥리치)')가 정상 일치합니다.\n[2단계 기기 진행 상태] 컵 디스펜서에서 컵 투하(추출)에 실패하여 음료 제조가 시작되지 못했습니다. (컵 걸림, 컵 소진 또는 컵 디스펜서 모터/센서 이상)",
+  "actionGuide": "1) 컵 디스펜서에 컵이 걸려 있거나 다 떨어졌는지 확인해 주세요.\n2) 컵 놓는 곳 아래쪽 센서에 물기나 이물질이 묻어 있다면 닦아준 뒤 [테스트 ➔ 컵]에서 시험해 주세요.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-05T23:57:02.664Z",
+  "intelligenceVersion": "v3.3.2r451-AI-LV31",
+  "details": {
+    "failedComponent": "컵 디스펜서 (Step 2 컵 투하)",
+    "rawSnippet": "orderId=784568764908325796 | 주문=\"바닐라라떼\" (HOT, 딥리치) ➔ 매칭=\"HOT 바닐라라떼 (딥리치) [GDH2003]\"",
+    "autoCancelStatus": "SKIPPED_CUP_ERROR",
+    "autoCancelBadge": "[컵 단계 대기/에러 (환불 확인 제외)]",
+    "autoCancelDetail": "컵 거치대 미감지(Step 3) 및 픽업 대기(Step 5)는 기기 제조 불가가 아니므로 우선 현장 컵 상태를 확인해 주세요.",
+    "autoCancelOrderId": "784568764908325796",
+    "autoCancelMenuName": "HOT 바닐라라떼 (딥리치)",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
