@@ -1,0 +1,23 @@
+{
+  "category": "RAW_MATERIAL_EMPTY",
+  "title": "커피머신(WMF) 원두 부족 또는 추출 준비 거절(returnvalue=4) · 원두 통/화면 알림 점검 필요",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · HOT)과 머신 레시피('HOT 아메리카노 (시그니처)')가 정상 일치합니다.\n[3단계 하드웨어/통신 스텝 정밀 원인] 커피머신(WMF)에서 원두 추출 준비 거절(returnvalue=4 · 원두 부족 또는 내부 알림) 상태가 감지되어 커피 샷 추출이 중단되었습니다.",
+  "actionGuide": "1) 커피머신 상단 원두 통(호퍼)에 원두가 비어 있거나 걸려 있지 않은지 확인하고 원두를 보충해 주세요.\n2) 커피머신 전면 화면의 알림(원두 부족 · 찌꺼기통 비우기 · 드립 트레이 등)을 확인·해제한 뒤 릴리 화면 [상태]에서 테스트 추출을 진행해 주세요.\n3) 조치 후에도 동일하면 커피머신 우측 하단 전원 스위치를 1회 껐다 켜고 재연결해 주세요.",
+  "severity": "CRITICAL",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-06T02:50:46.249Z",
+  "intelligenceVersion": "v3.3.2r451-AI-LV31",
+  "details": {
+    "failedComponent": "WMF 커피머신 (원두 부족 · 추출 준비 거절 returnvalue=4)",
+    "rawSnippet": "Error: WMF_CHECK_BEVERAGE_NOT_READY:COFFEE:30",
+    "autoCancelStatus": "TEST_BREW",
+    "autoCancelBadge": "[기기 수동 테스트추출 (환불 비대상)]",
+    "autoCancelDetail": "키오스크 고객 결제가 아닌 단말기 수동 테스트 추출(INSTANT-1796525397600) 건이므로 환불 대상이 아닙니다.",
+    "autoCancelOrderId": "INSTANT-1796525397600",
+    "autoCancelMenuName": "HOT 토피넛샷라떼",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
