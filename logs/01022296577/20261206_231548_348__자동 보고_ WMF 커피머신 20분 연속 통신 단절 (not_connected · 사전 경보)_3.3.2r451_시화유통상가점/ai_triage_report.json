@@ -1,0 +1,19 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "정수/온수 급수 유량 0ml 타임아웃 감지 (0ml / 목표 143ml) [제어보드 COM6 / 급수 밸브 점검]",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · ICE)과 머신 레시피('ICE 아메리카노 (시그니처)')가 정상 일치합니다.\n[3단계 하드웨어/통신 스텝 정밀 원인 및 자동복구 결과] 정수/온수 급수 1차 시도에서 유량이 0ml(0ml / 목표 143ml)로 타임아웃되었습니다. 시리얼 제어보드(board1, COM6) 일시 응답 지연 또는 매장 급수 밸브 잠김 상태입니다.",
+  "actionGuide": "1) 매장 급수 수도 밸브가 열려 있는지, 온수기/정수기 전원이 켜져 있는지 확인해 주세요.\n2) 릴리 화면 [테스트 ➔ 물/얼음]에서 정수/온수 토출을 시험해 주시고, 계속 0ml이면 [설정 ➔ 시리얼포트]에서 board1(COM6) 연결을 확인해 주세요.",
+  "severity": "CRITICAL",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-06T14:15:48.381Z",
+  "intelligenceVersion": "v3.3.2r451-AI-LV31",
+  "details": {
+    "flowTarget": 143,
+    "failedComponent": "시리얼 제어보드(board1, COM6) / 정수·온수 급수 밸브 (0ml 타임아웃)",
+    "rawSnippet": "event=water.out status=failed reason=timeout protocol=COLD name=정수 amount=100 goal=143 current=0",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
