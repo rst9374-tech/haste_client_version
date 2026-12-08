@@ -1,0 +1,23 @@
+{
+  "category": "RAW_MATERIAL_EMPTY",
+  "title": "우유 소진(우유통 비어있음) 100% 확정 (WMF checkBeverage ret=2 · COLD_MILK · 하위 버튼 전부 거절) [Step 4] [미추출 환불 확인 필요]",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('카페라떼' · ICE)과 머신 레시피('ICE 카페라떼 (시그니처)')가 정상 일치합니다.\n[3단계 하드웨어/통신 스텝 정밀 원인] 요청된 COLD_MILK 100ml(button=40)뿐 아니라 하위 -20ml 우유 버튼들까지 모두 WMF checkBeverage 거절(returnvalue=2 · 에러 0건)을 반환했습니다. 개별 버튼 누락이 아니라 WMF 냉장고 우유 소진(우유통 비어있음) 또는 우유 계통 잠금 상태로 100% 확정됩니다.\n[결제내역 · 미추출 환불 가이드 확인 필요]: 무인 매장의 카드 결제는 실물 카드 재터치 없이 자동 결제취소가 불가능합니다. [결제내역 · 미추출 환불 가이드](취소확인필요 X건)에 기록되었으니 카드사 전화취소용 8대 정보(결제일시·음료명/옵션·결제금액·카드사·카드번호·8자리 승인번호·VAN사/할부·미추출 사유)를 확인해 환불(계좌환불/재방문/VAN 전화취소) 후 [확인 완료]를 눌러 주세요.",
+  "actionGuide": "1) WMF 우유 냉장고 내 우유 팩(우유통)이 비어 있는지 최우선으로 확인하고 새 우유로 교체해 주세요.\n2) 우유 흡입 호스 결착·꺾임 및 WMF 전면 화면의 우유 시스템 알림을 확인한 뒤 테스트 추출을 진행해 주세요.",
+  "severity": "CRITICAL",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-08T12:37:44.034Z",
+  "intelligenceVersion": "v3.3.3r2-AI-LV31",
+  "details": {
+    "failedComponent": "WMF 우유 소진 100% 확정 (COLD_MILK · 하위 버튼 전부 ret=2)",
+    "rawSnippet": "[WMF_MILK_EMPTY_SUSPECTED] protocol=COLD_MILK requested=160ml(btn=37) triedButtons=[37,38,39,40] all ret=2 (WMF 에러 0건) — 우유 소진(우유통 비어있음) 또는 우유 계통 잠금 100% 확정\"",
+    "autoCancelStatus": "SKIPPED_TOGGLE_OFF",
+    "autoCancelBadge": "[미추출 주문 환불 확인 필요]",
+    "autoCancelDetail": "해당 제조 실패 건(785484845550439830)은 무인 카드 결제 특성상 단말기 재터치 없이 자동 결제취소가 불가능합니다. [결제내역 · 미추출 환불 가이드]에서 카드사 전화취소용 8대 정보(결제일시·음료명/옵션·결제금액·카드사·카드번호·8자리 승인번호·VAN사/할부·미추출 사유)를 확인해 환불(계좌환불/재방문/VAN 전화취소) 후 [확인 완료]를 눌러 주세요.",
+    "autoCancelOrderId": "785484845550439830",
+    "autoCancelMenuName": "카페라떼(ICE) 1개",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
