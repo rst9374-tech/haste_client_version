@@ -1,0 +1,18 @@
+{
+  "category": "NORMAL_INSPECT",
+  "title": "커피머신(WMF) 우유 세척 시작 권고 알림(errorCode=530)으로 인해 '세척 중' 표시가 유지되었습니다 [자동 해제 패치 완료]",
+  "rootCause": "[WMF 세척 권고 알림(errorCode=530) 감지] 커피머신(WMF)에서 실제 세척이 돌아가는 중이 아니라 '우유 강제 세척 관리 메뉴에서 우유 시스템 세척을 시작하십시오'(errorCode=530)라는 사전 권고 알림을 보냈는데, 구버전에서 이를 '본체 세척 진행 중(wmf_system_cleaning)'으로 인식하여 [상태] 화면의 '세척 중' 표시와 DID 점검 화면이 꺼지지 않고 유지되었습니다.",
+  "actionGuide": "1) 최신 버전(v3.3.2r230+)에서는 errorCode=530(세척 시작 권고 알림)을 세척 진행으로 오인하지 않고 즉시 알림 해제(clearError)하여 '세척 중'이 켜지지 않습니다.\n2) [상태] 화면 우측 상단의 '세척 중' 버튼을 한 번 클릭하시면 고착된 세척 상태가 즉시 해제되어 정상 화면으로 복귀합니다.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-08T14:28:31.307Z",
+  "intelligenceVersion": "v3.3.3r2-AI-LV31",
+  "details": {
+    "failedComponent": "WMF 커피머신 errorCode=530 (우유 시스템 세척 시작 권고 알림)",
+    "ruleCode": "RULE-WMF-ERROR530-CLEANING-REMINDER-FALSE-LOCK",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
