@@ -1,0 +1,34 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "커피머신 · 추출 (Step 4) 단계 이상 감지 · 확인 필요",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노(디카페인)' · HOT)과 머신 레시피('HOT 아메리카노 (디카페인)')가 정상 일치합니다.\n[2단계 기기 진행 상태] 커피머신 · 추출 (Step 4) 구간에서 이상 신호가 감지되었습니다 ([자동 보고][P2/MINOR_RETRY_OR_WARN] [스텝4 오류] HOT 아메리카노 (디카페인) 제조 장애 (INSTANT-1796904961078): [INSTANT-1796904961078] [HOT 아메리카노 (디카페인)] 주문스텝4 실패).\n[실로그 근거] [task] [2026-12-10 21:17:53.290] [error] [task] event=brew.step status=failed orderId=INSTANT-1796904961078 menuName=HOT_아메리카노_(디카페인) step=step4 reason=step_failed message=\"[INSTANT-17969",
+  "actionGuide": "릴리 화면 [상태]에서 해당 장치 연결 및 정상 작동 여부를 확인해 주세요.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-10T12:17:56.570Z",
+  "intelligenceVersion": "v3.3.3r3-AI-LV31",
+  "details": {
+    "failedComponent": "커피머신 · 추출 (Step 4)",
+    "rawSnippet": "[task] [2026-12-10 21:17:53.290] [error] [task] event=brew.step status=failed orderId=INSTANT-1796904961078 menuName=HOT_아메리카노_(디카페인) step=step4 reason=step_failed message=\"[INSTANT-17969",
+    "autoCancelStatus": "TEST_BREW",
+    "autoCancelBadge": "[기기 수동 테스트추출 (환불 비대상)]",
+    "autoCancelDetail": "키오스크 고객 결제가 아닌 단말기 수동 테스트 추출(INSTANT-1796904961078) 건이므로 환불 대상이 아닙니다.",
+    "autoCancelOrderId": "INSTANT-1796904961078",
+    "autoCancelMenuName": "HOT 아메리카노 (디카페인)",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.8",
+    "needsTossPosRestart": false,
+    "soldOutAuditTimeline": [
+      "15:08:44 [토스엔진-품절전환] \"복숭아티(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스엔진-품절전환] \"아샷추(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스엔진-품절전환] \"더블아샷추(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스엔진-품절전환] \"복숭아에이드(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스엔진-품절전환] \"더블아샷추(제로슈가)(디카페인)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스엔진-품절전환] \"아샷추(제로슈가)(디카페인)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)",
+      "15:08:44 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(6건) | 로컬키오스크캐시(7050)=성공(107건) | 최종변경=6건",
+      "15:08:44 [토스동기화-결과] 토스반영변경=18건 | 최종토스품절=18종 | 상태=성공(Exit 0)"
+    ],
+    "soldOutAuditSummary": "15:08:44 [토스엔진-품절전환] \"복숭아티(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스엔진-품절전환] \"아샷추(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스엔진-품절전환] \"더블아샷추(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스엔진-품절전환] \"복숭아에이드(제로슈가)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스엔진-품절전환] \"더블아샷추(제로슈가)(디카페인)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스엔진-품절전환] \"아샷추(제로슈가)(디카페인)\" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=홍차 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false) ➔ 15:08:44 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(6건) | 로컬키오스크캐시(7050)=성공(107건) | 최종변경=6건 ➔ 15:08:44 [토스동기화-결과] 토스반영변경=18건 | 최종토스품절=18종 | 상태=성공(Exit 0)"
+  }
+}
