@@ -1,0 +1,87 @@
+[2026-12-15 11:04:52.137] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797300291820 bill=0000 menuCount=1 mappings=[{"baseCode":"MNI1002","recipeCode":"MNI1002","matchedMenuName":"ICE_아메리카노_(디카페인)","stepsSummary":"CUP:ICE,_COFFEE:61,_ICE:6000,_COLD:155,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-15 11:05:36.383] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797300291820 bill=0000 menuCount=1
+[2026-12-15 11:51:52.130] [info]  [TOSS PLUGIN HEARTBEAT] pluginVersion=v3.6.7-universal, storeNo=
+[2026-12-15 11:55:05.200] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787875317061507694 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3400, paid=0, payments=0)
+[2026-12-15 11:55:08.153] [info]  [TOSS RAW ORDER] orderId=787875317061507694, orderKey=키오-001_bfd8ec61-4ed1-41bc-aa3e-0847bc7573a5, pluginVersion=v3.6.7-universal, totalPrice=3400, items=[{"name":"아샷추(제로슈가)","productNo":"18962753","category":"Coffee","count":1,"basePrice":3600,"optionPrice":-200,"unitPrice":3400,"totalPrice":3400,"options":[{"optionName":"연하게","optionCode":"1958026","price":-200,"quantity":1}]}]
+[2026-12-15 11:55:08.156] [info]  [TOSS PAYMENT DETAILS] orderId=787875317061507694, details={"approvedNo":"85512688","approvedAt":"2026-12-15 11:55:15","paymentKey":"samXDVlDWYeTle4JFQ5C8"}
+[2026-12-15 11:55:08.164] [info]  [TOSS ITEM RESOLVED] orderId=787875317061507694, item="아샷추(제로슈가)" (std="아샷추(제로슈가)", code=18962753) | rawOptions=[{"optionName":"연하게","optionCode":"1958026","price":-200,"quantity":1}] ➔ resolved="아샷추(제로슈가)" (MSI9378) steps={"step1":["CUP","ICE"],"step2":["COFFEE",30],"step3":["ICE","6000"],"step4":["COLD","120"],"step5":["홍차","50"]}
+[2026-12-15 11:56:09.216] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787875581902619307 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=1330, paid=0, payments=0)
+[2026-12-15 11:56:11.218] [info]  [TOSS RAW ORDER] orderId=787875581902619307, orderKey=키오-002_ababa9cc-feea-41bb-bfda-7e7b40923f1b, pluginVersion=v3.6.7-universal, totalPrice=1330, items=[{"name":"몽베스트생수","productNo":"18956227","category":"에이드/기타음료","count":1,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":1500,"options":[]}]
+[2026-12-15 11:56:11.222] [info]  [TOSS PAYMENT DETAILS] orderId=787875581902619307, details={"approvedNo":"85942695","approvedAt":"2026-12-15 11:56:18","paymentKey":"W2bZUuZNRRZyhZqmWyQXY"}
+[2026-12-15 11:56:11.225] [info]  🍰 [HASTE Dessert Order Detected] orderId=787875581902619307, items=[{"name":"몽베스트생수","stdName":"몽베스트생수","count":1,"options":[],"productNo":"18956227","basePrice":1500,"optionPrice":0,"unitPrice":1500}]
+[2026-12-15 11:56:45.893] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=787875317061507694 bill=787875317061507694 menuCount=1
+[2026-12-15 12:08:47.185] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787878764137838496 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2500, paid=0, payments=0)
+[2026-12-15 12:08:57.297] [info]  [TOSS RAW ORDER] orderId=787878764137838496, orderKey=키오-003_1470af01-82d1-4b68-b578-0ecbcfd67302, pluginVersion=v3.6.7-universal, totalPrice=2500, items=[{"name":"아메리카노","productNo":"18769407","category":"Coffee","count":1,"basePrice":2500,"optionPrice":0,"unitPrice":2500,"totalPrice":2500,"options":[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}]}]
+[2026-12-15 12:08:57.299] [info]  [TOSS PAYMENT DETAILS] orderId=787878764137838496, details={"approvedNo":"68788132","approvedAt":"2026-12-15 12:09:05","paymentKey":"rPIZEoUo9hyWsE5dCS2UM"}
+[2026-12-15 12:08:57.304] [info]  [TOSS ITEM RESOLVED] orderId=787878764137838496, item="아메리카노" (std="아메리카노", code=18769407) | rawOptions=[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (시그니처)" (GSH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT","280"]}
+[2026-12-15 12:10:26.807] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=787878764137838496 bill=787878764137838496 menuCount=1
+[2026-12-15 12:16:27.255] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787880694000005852 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=2865, paid=0, payments=0)
+[2026-12-15 12:16:30.152] [info]  [TOSS RAW ORDER] orderId=787880694000005852, orderKey=키오-004_1c688bd1-db95-43b8-954c-a509d1a854aa, pluginVersion=v3.6.7-universal, totalPrice=2865, items=[{"name":"에스프레소 도피오(디카페인)","productNo":"18991645","category":"디카페인","count":1,"basePrice":3000,"optionPrice":0,"unitPrice":3000,"totalPrice":3000,"options":[]}]
+[2026-12-15 12:16:30.154] [info]  [TOSS PAYMENT DETAILS] orderId=787880694000005852, details={"approvedNo":"39625383","approvedAt":"2026-12-15 12:16:37","paymentKey":"89nbNKCDIyY7QUgfmEI1H"}
+[2026-12-15 12:16:30.160] [info]  [TOSS ITEM RESOLVED] orderId=787880694000005852, item="에스프레소 도피오(디카페인)" (std="에스프레소 도피오(디카페인)", code=18991645) | rawOptions=[] ➔ resolved="HOT 에스프레소 도피오 (디카페인)" (GNH1000) steps={"step1":["CUP","HOT"],"step2":["COFFEE","61"]}
+[2026-12-15 12:20:20.400] [error] [toss] event=order.failed status=failed stage=HARDWARE source=toss virtual=off mode=order orderId=787880694000005852 bill=787880694000005852 menuCount=1 error=HW물리검증_실패:_컵_미거치_시간초과_(고객_컵_미투입_·_Timeout_has_occurred)
+[2026-12-15 12:26:51.285] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787883311736456761 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3700, paid=0, payments=0)
+[2026-12-15 12:26:54.539] [info]  [TOSS RAW ORDER] orderId=787883311736456761, orderKey=키오-005_a7cb89b8-7b0b-4a5b-9737-3171d3dd4514, pluginVersion=v3.6.7-universal, totalPrice=3700, items=[{"name":"바닐라라떼","productNo":"18990272","category":"Coffee","count":1,"basePrice":3700,"optionPrice":0,"unitPrice":3700,"totalPrice":3700,"options":[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}]}]
+[2026-12-15 12:26:54.542] [info]  [TOSS PAYMENT DETAILS] orderId=787883311736456761, details={"approvedNo":"77339239","approvedAt":"2026-12-15 12:27:01","paymentKey":"0p5ky5klEllNdZqTbAcNk"}
+[2026-12-15 12:26:54.553] [info]  [TOSS ITEM RESOLVED] orderId=787883311736456761, item="바닐라라떼" (std="바닐라라떼", code=18990272) | rawOptions=[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}] ➔ resolved="HOT 바닐라라떼 (시그니처)" (GSH2003) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT_MILK","260"],"step4":["바닐라","40"]}
+[2026-12-15 12:28:04.371] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787883610215536583 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3700, paid=0, payments=0)
+[2026-12-15 12:28:06.667] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=787883311736456761 bill=787883311736456761 menuCount=1
+[2026-12-15 12:28:08.440] [info]  [TOSS RAW ORDER] orderId=787883610215536583, orderKey=키오-006_2c480d83-626d-48b1-9682-a94009386765, pluginVersion=v3.6.7-universal, totalPrice=3700, items=[{"name":"바닐라라떼","productNo":"18990272","category":"Coffee","count":1,"basePrice":3700,"optionPrice":0,"unitPrice":3700,"totalPrice":3700,"options":[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}]}]
+[2026-12-15 12:28:08.442] [info]  [TOSS PAYMENT DETAILS] orderId=787883610215536583, details={"approvedNo":"18109702","approvedAt":"2026-12-15 12:28:17","paymentKey":"C7i-cGKDPRloAuFvbhGjh"}
+[2026-12-15 12:28:08.455] [info]  [TOSS ITEM RESOLVED] orderId=787883610215536583, item="바닐라라떼" (std="바닐라라떼", code=18990272) | rawOptions=[{"optionName":"HOT","optionCode":"1958022","price":0,"quantity":1}] ➔ resolved="HOT 바닐라라떼 (시그니처)" (GSH2003) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT_MILK","260"],"step4":["바닐라","40"]}
+[2026-12-15 12:30:01.889] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=787883610215536583 bill=787883610215536583 menuCount=1
+[2026-12-15 12:30:28.327] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=787884220109279338 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=4800, paid=0, payments=0)
+[2026-12-15 12:30:32.156] [info]  [TOSS RAW ORDER] orderId=787884220109279338, orderKey=키오-007_30194e8d-4ffa-4b0f-bed7-4e7fca3a64c4, pluginVersion=v3.6.7-universal, totalPrice=4800, items=[{"name":"떠먹는티라미수","productNo":"18957222","category":"디저트","count":1,"basePrice":4800,"optionPrice":0,"unitPrice":4800,"totalPrice":4800,"options":[]}]
+[2026-12-15 12:30:32.161] [info]  [TOSS PAYMENT DETAILS] orderId=787884220109279338, details={"approvedNo":"77397671","approvedAt":"2026-12-15 12:30:39","paymentKey":"4uXXi5HTrdq5TBo8S06Pc"}
+[2026-12-15 12:30:32.166] [info]  🍰 [HASTE Dessert Order Detected] orderId=787884220109279338, items=[{"name":"떠먹는티라미수","stdName":"떠먹는티라미수","count":1,"options":[],"productNo":"DESSERT003","basePrice":4800,"optionPrice":0,"unitPrice":4800}]
+[2026-12-15 12:31:54.486] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797305514151 bill=0000 menuCount=1 mappings=[{"baseCode":"GSH2003","recipeCode":"GSH2003","matchedMenuName":"HOT_바닐라라떼_(시그니처)","stepsSummary":"CUP:HOT,_COFFEE:60,_HOT_MILK:260,_바닐라:40,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-15 12:32:06.079] [info]  [Toss Autopilot] [품절추적][자동품절-발동] 시럽="바닐라" 사유="보드·모터 통신 불량 (명령 미전달)" | 신규자동품절(7종)=[바닐라라떼, 바닐라카라멜라떼, 오렌지바닐라라떼, 플럼바닐라라떼, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼] | 현재결함시럽=[바닐라] | 누적자동품절(7종) | 토스동기화=일반
+[2026-12-15 12:32:06.134] [info]  [Toss Autopilot] 🚨 [시럽 자동품절 연동] 바닐라 (실제 음료 제조 중 시럽 미추출 ➔ 자동 품절) — 대상 음료 7종 토스 키오스크 동기화 예약됨...
+[2026-12-15 12:32:08.030] [info]  [Toss Autopilot] [품절추적][토스동기화-출발] 트리거="바닐라 시럽자동품절(보드·모터 통신 불량 (명령 미전달))" | 자동품절(23종)=[바닐라라떼, 바닐라카라멜라떼, 오렌지바닐라라떼, 플럼바닐라라떼, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI2003, MSI9045, MSI9047, MMI3033, 바닐라라떼(디카페인), 바닐라라떼디카페인, MNI2003, 바닐라카라멜샷라떼(디카페인), 바닐라카라멜샷라떼디카페인, MNI9045, 토피넛샷라떼(디카페인), 토피넛샷라떼디카페인, MNI9047, MMI9046, MMI3026, MMI3029] | 수동품절(0종)=[] | 명시적큐()
+[2026-12-15 12:32:09.131] [info]  [Toss Autopilot] [토스 중앙 금고] 최신 본사 인증 세션(v803) 동기화 완료
+[2026-12-15 12:32:56.468] [error] [manual] event=order.failed status=failed stage=HARDWARE source=manual virtual=off mode=test orderId=INSTANT-1797305514151 bill=0000 menuCount=1 syrupName=바닐라 error=바닐라_시럽_미추출_([INSTANT-1797305514151]_[HOT_바닐라라떼_(시그니처)]_주문스텝4_실패)
+[2026-12-15 12:33:09.108] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\커피에반하다\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-15 12:33:09.160] [info]  [Toss Autopilot] ================================================================================
+[2026-12-15 12:33:09.161] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 헤이스트 김포걸포점 (김성규) 실행 시작
+[2026-12-15 12:33:09.162] [info]  [Toss Autopilot] 📱 대시보드: 01074779363 / 개발자 이메일: rst9374@gmail.com
+[2026-12-15 12:33:09.165] [info]  [Toss Autopilot] ================================================================================
+[2026-12-15 12:33:10.160] [info]  [Toss Autopilot] ⚡ [하이브리드 :7050 + 본사(/b/798) Pure-HTTP 직통 모드] "헤이스트 김포걸포점" (#732367) — 토스 POS 무재시작·무브라우저로 동기화합니다.
+[2026-12-15 12:33:10.171] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "헤이스트 김포걸포점" (#732367)
+[2026-12-15 12:33:10.174] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-15 12:33:10.259] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\커피에반하다\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-15 12:33:10.261] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-15 12:33:10.264] [info]  [Toss Autopilot] 🏬 [1/1] "헤이스트 김포걸포점" (#732367) 매장 작업 시작...
+[2026-12-15 12:33:10.265] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-15 12:33:11.169] [info]  [Toss Autopilot] 🥛 [헤이스트 김포걸포점] 시럽·우유 재고 연동 토스 키오스크 품절/판매중 초고속 동기화 시작...
+[2026-12-15 12:33:11.394] [info]  [Toss Autopilot] [품절추적][토스엔진-입력] 매장=헤이스트 김포걸포점(mid=732367) | 릴리전달_자동품절(23종)=[바닐라라떼, 바닐라카라멜라떼, 오렌지바닐라라떼, 플럼바닐라라떼, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI2003, MSI9045, MSI9047, MMI3033, 바닐라라떼(디카페인), 바닐라라떼디카페인, MNI2003, 바닐라카라멜샷라떼(디카페인), 바닐라카라멜샷라떼디카페인, MNI9045, 토피넛샷라떼(디카페인), 토피넛샷라떼디카페인, MNI9047, MMI9046, MMI3026, MMI3029] | 릴리전달_수동품절(0종)=[] | 명시적클릭() | 금고보존_수동품절(0종)
+[2026-12-15 12:33:12.184] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "바닐라라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.186] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "바닐라카라멜라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.188] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "오렌지바닐라라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.192] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "바닐라라떼(디카페인)" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.195] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "플럼바닐라라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.197] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "바닐라카라멜샷라떼(디카페인)" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.201] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "바닐라카라멜샷라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.203] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "토피넛라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.204] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "토피넛샷라떼(디카페인)" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.205] [info]  [Toss Autopilot] [품절추적][토스엔진-품절전환] "토피넛샷라떼" (기존=ON_SALE ➔ 변경=SOLD_OUT) | 사유=바닐라 시럽 미추출 자동품절 (시럽결함=true, 재고소진=true, 점주수동=false)
+[2026-12-15 12:33:12.206] [info]  [Toss Autopilot] [품절추적][토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(10건) | 로컬키오스크캐시(7050)=성공(107건) | 최종변경=10건
+[2026-12-15 12:33:12.208] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '바닐라라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.208] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '바닐라카라멜라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.210] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '오렌지바닐라라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.211] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '바닐라라떼(디카페인)' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.212] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '플럼바닐라라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.213] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '바닐라카라멜샷라떼(디카페인)' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.213] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '바닐라카라멜샷라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.214] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '토피넛라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.215] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '토피넛샷라떼(디카페인)' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.217] [info]  [Toss Autopilot] ✅ [헤이스트 김포걸포점] '토피넛샷라떼' 상태 전환: 판매중(ON_SALE) ➔ 품절(SOLD_OUT) (바닐라 시럽 미추출 자동품절)
+[2026-12-15 12:33:12.219] [info]  [Toss Autopilot] 🎉 [헤이스트 김포걸포점] 총 10개 상품 상태 반영 완료! (품절 전환: 10건 / 판매중 복구: 0건 / 노출 변경: 0건)
+[2026-12-15 12:33:13.311] [info]  [Toss Autopilot] ================================================================================
+[2026-12-15 12:33:13.312] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-15 12:33:13.313] [info]  [Toss Autopilot] ================================================================================
+[2026-12-15 12:33:13.314] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-15 12:33:13.315] [info]  [Toss Autopilot] • [매장 1] 헤이스트 김포걸포점 (#732367): 총 107개 중 시럽·우유 품절동기화 완료 (품절전환 10건 / 판매중복구 0건 / 노출변경 0건)
+[2026-12-15 12:33:13.330] [info]  [Toss Autopilot] [품절추적][토스동기화-결과] 토스반영변경=23건 | 최종토스품절=23종 | 상태=성공(Exit 0)
+[2026-12-15 12:33:32.865] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797305612476 bill=0000 menuCount=1 mappings=[{"baseCode":"GNH1000","recipeCode":"GNH1000","matchedMenuName":"HOT_에스프레소_도피오_(디카페인)","stepsSummary":"CUP:HOT,_COFFEE:61,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-15 12:34:45.705] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797305685385 bill=0000 menuCount=1 mappings=[{"baseCode":"GNH1000","recipeCode":"GNH1000","matchedMenuName":"HOT_에스프레소_도피오_(디카페인)","stepsSummary":"CUP:HOT,_COFFEE:61,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-15 12:35:43.446] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797305685385 bill=0000 menuCount=1
