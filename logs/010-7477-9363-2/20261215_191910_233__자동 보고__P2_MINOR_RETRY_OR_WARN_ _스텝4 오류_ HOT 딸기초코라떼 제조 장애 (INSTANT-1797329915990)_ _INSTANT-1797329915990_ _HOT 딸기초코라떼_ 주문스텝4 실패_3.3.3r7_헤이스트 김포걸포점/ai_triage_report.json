@@ -1,0 +1,19 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "커피머신 · 추출 (Step 4) 단계 이상 감지 · 확인 필요",
+  "rootCause": "[감지 구간: 커피머신 · 추출 (Step 4)] 음료 제조 중 이상 신호가 감지되었습니다 ([자동 보고][P2/MINOR_RETRY_OR_WARN] [스텝4 오류] HOT 딸기초코라떼 제조 장애 (INSTANT-1797329915990): [INSTANT-1797329915990] [HOT 딸기초코라떼] 주문스텝4 실패).\n[실로그 근거] [task] [2026-12-15 19:18:59.071] [error] [task] event=brew.step status=failed orderId=INSTANT-1797329915990 menuName=HOT_딸기초코라떼 step=step4 reason=step_failed message=\"[INSTANT-17973299159",
+  "actionGuide": "릴리 화면 [상태]에서 해당 장치 연결 및 정상 작동 여부를 확인해 주세요.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-15T10:19:10.270Z",
+  "intelligenceVersion": "v3.3.3r6-AI-LV31",
+  "details": {
+    "failedComponent": "커피머신 · 추출 (Step 4)",
+    "rawSnippet": "[task] [2026-12-15 19:18:59.071] [error] [task] event=brew.step status=failed orderId=INSTANT-1797329915990 menuName=HOT_딸기초코라떼 step=step4 reason=step_failed message=\"[INSTANT-17973299159",
+    "autoCancelStatus": "TEST_BREW",
+    "autoCancelBadge": "[기기 수동 테스트추출 (환불 비대상)]",
+    "autoCancelDetail": "키오스크 고객 결제가 아닌 단말기 수동 테스트 추출(INSTANT-1797329915990) 건이므로 환불 대상이 아닙니다.",
+    "autoCancelOrderId": "INSTANT-1797329915990",
+    "autoCancelMenuName": "HOT 딸기초코라떼"
+  }
+}
