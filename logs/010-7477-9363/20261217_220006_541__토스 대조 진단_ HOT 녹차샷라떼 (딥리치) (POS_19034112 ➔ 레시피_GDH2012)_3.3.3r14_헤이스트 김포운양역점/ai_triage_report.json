@@ -1,0 +1,21 @@
+{
+  "category": "TOSS_KIOSK",
+  "title": "토스 키오스크 상품·옵션 동기화 및 자동 대조 완료",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · HOT)과 머신 레시피('HOT 아메리카노 (시그니처)')가 정상 일치합니다.\n[품절·복구 추적 이력] 21:40:05 [테스트페이지-시럽추출] 슬롯=15번 시럽=\"바닐라\" 목표=40ml 감지펄스=11(추정=14ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)",
+  "actionGuide": "토스 상품 동기화 후 실제 키오스크 적용을 위해 [파란색 키오스크 버튼 OFF ➔ ON] 확인을 눌러 적용하세요.",
+  "severity": "INFO",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-17T13:00:06.673Z",
+  "intelligenceVersion": "v3.3.3r14-AI-LV32",
+  "details": {
+    "rawSnippet": "orderId=788751105336335559 | 주문=\"아메리카노\" (HOT) ➔ 매칭=\"HOT 아메리카노 (시그니처) [GSH1002]\"",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false,
+    "soldOutAuditTimeline": [
+      "21:40:05 [테스트페이지-시럽추출] 슬롯=15번 시럽=\"바닐라\" 목표=40ml 감지펄스=11(추정=14ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)"
+    ],
+    "soldOutAuditSummary": "21:40:05 [테스트페이지-시럽추출] 슬롯=15번 시럽=\"바닐라\" 목표=40ml 감지펄스=11(추정=14ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)"
+  }
+}
