@@ -1,0 +1,202 @@
+[2026-12-21 02:29:12.362] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=789907183801708659 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=6400, paid=0, payments=0)
+[2026-12-21 02:29:20.339] [info]  [TOSS RAW ORDER] orderId=789907183801708659, orderKey=키오-001_d0e3ae51-d163-4f73-9fc5-7f775d1101b7, pluginVersion=v3.6.7-universal, totalPrice=6400, items=[{"name":"녹차초코라떼","productNo":"18769321","category":"생우유라떼","count":1,"basePrice":3200,"optionPrice":0,"unitPrice":3200,"totalPrice":3200,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]},{"name":"바닐라카라멜라떼","productNo":"18769335","category":"생우유라떼","count":1,"basePrice":3200,"optionPrice":0,"unitPrice":3200,"totalPrice":3200,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 02:29:20.340] [info]  [TOSS PAYMENT DETAILS] orderId=789907183801708659, details={"approvedNo":"79737722","approvedAt":"2026-12-21 02:29:15","paymentKey":"vlAYvltqoVPloeIzsx789"}
+[2026-12-21 02:29:20.343] [info]  [TOSS ITEM RESOLVED] orderId=789907183801708659, item="녹차초코라떼" (std="녹차초코라떼", code=18769321) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 녹차라떼 (초코)" (GMI3001) steps={"step1":["CUP","ICE"],"step2":["ICE","5300"],"step3":["COLD_MILK","180"],"step4":["녹차","30"],"step5":["초코","30"]}
+[2026-12-21 02:29:20.345] [info]  [TOSS ITEM RESOLVED] orderId=789907183801708659, item="바닐라카라멜라떼" (std="바닐라카라멜라떼", code=18769335) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 바닐라카라멜라떼" (GMI3026) steps={"step1":["CUP","ICE"],"step2":["ICE","5300"],"step3":["COLD_MILK","200"],"step4":["바닐라","15"],"step5":["카라멜","35"]}
+[2026-12-21 02:30:16.352] [error] [toss] event=order.failed status=failed stage=HARDWARE source=toss virtual=off mode=order orderId=789907183801708659 bill=789907183801708659 menuCount=2 canceledRemainingMenus=0 error=HW물리검증_실패:_[789907183801708659]_[ICE_바닐라카라멜라떼]_주문스텝4_실패
+[2026-12-21 02:30:16.353] [info]  [TOSS-REFUND-GUIDE] 제조 실패 미추출 환불 가이드 기록: 주문번호=789907183801708659, 메뉴="ICE 바닐라카라멜라떼", 사유="[부분 미추출: 1/2잔 완료 후 "ICE 바닐라카라멜라떼" 실패] [789907183801708659] [ICE 바닐라카라멜라떼] 주문스텝4 실패"
+[2026-12-21 02:30:16.361] [info]  [TOSS-REFUND-GUIDE] [미추출 환불 가이드 기록] 주문번호=789907183801708659 메뉴=녹차초코라떼(ICE) 외 1건 (총 2개) 사유=[부분 미추출: 1/2잔 완료 후 "ICE 바닐라카라멜라떼" 실패] [789907183801708659] [ICE 바닐라카라멜라떼] 주문스텝4 실패
+[2026-12-21 02:45:13.377] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=789911214959868313 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=6900, paid=0, payments=0)
+[2026-12-21 02:45:17.326] [info]  [TOSS RAW ORDER] orderId=789911214959868313, orderKey=키오-002_194ffcd3-0c8e-429e-93f7-4154da2ba950, pluginVersion=v3.6.7-universal, totalPrice=6900, items=[{"name":"토피넛샷라떼(디카페인)","productNo":"20125495","category":"디카페인","count":1,"basePrice":3700,"optionPrice":0,"unitPrice":3700,"totalPrice":3700,"options":[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}]},{"name":"바닐라카라멜샷라떼","productNo":"20125508","category":"Coffee","count":1,"basePrice":3200,"optionPrice":0,"unitPrice":3200,"totalPrice":3200,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 02:45:17.326] [info]  [TOSS PAYMENT DETAILS] orderId=789911214959868313, details={"approvedNo":"41495969","approvedAt":"2026-12-21 02:45:13","paymentKey":"VcXU6jGmryCwuABaFCcCs"}
+[2026-12-21 02:45:17.330] [info]  [TOSS ITEM RESOLVED] orderId=789911214959868313, item="토피넛샷라떼(디카페인)" (std="토피넛샷라떼(디카페인)", code=20125495) | rawOptions=[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}] ➔ resolved="HOT 토피넛샷라떼" (GNH9047) steps={"step1":["CUP","HOT"],"step2":["COFFEE",47],"step3":["HOT_MILK",260],"step4":["헤이즐넛","15"],"step5":["카라멜","15"],"step6":["바닐라","10"]}
+[2026-12-21 02:45:17.332] [info]  [TOSS ITEM RESOLVED] orderId=789911214959868313, item="바닐라카라멜샷라떼" (std="바닐라카라멜샷라떼", code=20125508) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="바닐라카라멜샷라떼" (GSI9045) steps={"step1":["CUP","ICE"],"step2":["COFFEE",46],"step3":["ICE","5000"],"step4":["COLD_MILK",140],"step5":["바닐라","25"],"step6":["카라멜","15"]}
+[2026-12-21 02:47:46.969] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=789911214959868313 bill=789911214959868313 menuCount=2
+[2026-12-21 03:32:14.235] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-21 03:32:23.196] [info]  [Toss Autopilot] 🚀 [토스 자동 동기화] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 변경 사항을 감지하여 백그라운드 무재시작 자동 동기화를 실행합니다. (미동기화 11건: 토스 미등록 0건 · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건)
+[2026-12-21 03:32:23.349] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EpisodeMINI\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-21 03:32:23.351] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 03:32:23.351] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 신림고시촌점 (한동민) 실행 시작
+[2026-12-21 03:32:23.351] [info]  [Toss Autopilot] 📱 대시보드: 010-3315-2525 / 개발자 이메일: banhada43@naver.com
+[2026-12-21 03:32:23.352] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 03:32:23.401] [info]  [Toss Autopilot] ⚡ [하이브리드 :7050 + 본사(/b/798) Pure-HTTP 직통 모드] "신림고시촌점" (#716761) — 토스 POS 무재시작·무브라우저로 동기화합니다.
+[2026-12-21 03:32:23.402] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "신림고시촌점" (#716761)
+[2026-12-21 03:32:23.402] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-21 03:32:23.885] [info]  [Toss Autopilot] 📊 [본사 /b/798 통합 실매출 & 판매순위 수집] 대상 가맹점 1곳 (2026-11-21 ~ 2026-12-20) Read-Only 조회 중...
+[2026-12-21 03:32:25.883] [info]  [Toss Autopilot] ✅ [본사 /b/798 실매출 수집 완료] 연결 가맹점 9곳 통합 매출·카테고리 리포트 캐시 및 본사 API 전송 완료!
+[2026-12-21 03:32:26.125] [info]  [Toss Autopilot] 🖥️ [키오스크 대기배경 계절(WINTER/12월)·시럽 자동 선별] 본사(/b/798) 및 연결 가맹점 메뉴 대조 중...
+[2026-12-21 03:32:26.758] [info]  [Toss Autopilot] 🖥️ [토스 /b/798 키오스크 화면설정 수신] 배너 4건 · 매장 8개 동기화 완료
+[2026-12-21 03:32:26.759] [info]  [Toss Autopilot] ✅ [키오스크 대기배경 계절(WINTER)·시럽 선별 동기화 완료] 선택  (이미 최신 상태 일치)
+[2026-12-21 03:32:26.764] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EpisodeMINI\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-21 03:32:26.769] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-21 03:32:26.769] [info]  [Toss Autopilot] 🏬 [1/1] "신림고시촌점" (#716761) 매장 작업 시작...
+[2026-12-21 03:32:26.770] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-21 03:32:26.945] [info]  [Toss Autopilot] [품절추적][토스엔진-입력] 매장=신림고시촌점(mid=716761) | 릴리전달_자동품절(0종)=[] | 릴리전달_수동품절(0종)=[] | 명시적클릭() | 금고보존_수동품절(0종)
+[2026-12-21 03:32:27.605] [info]  [Toss Autopilot] [품절추적][토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(12건) | 로컬키오스크캐시(7050)=성공(130건) | 최종변경=12건
+[2026-12-21 03:32:27.605] [info]  [Toss Autopilot] ✏️ [신림고시촌점] '오미자에이드' 표시 상품명 1:1 직통 동기화 완료: 오미자에이드 ➔ 오미자에이드(제로슈가)
+[2026-12-21 03:32:27.606] [info]  [Toss Autopilot] 📂 [신림고시촌점] '복숭아티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.607] [info]  [Toss Autopilot] 📂 [신림고시촌점] '밀크티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.607] [info]  [Toss Autopilot] 📂 [신림고시촌점] '딸기밀크티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.607] [info]  [Toss Autopilot] 📂 [신림고시촌점] '얼그레이티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.607] [info]  [Toss Autopilot] 📂 [신림고시촌점] '자몽차' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.608] [info]  [Toss Autopilot] 📂 [신림고시촌점] '허니자몽블랙티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.608] [info]  [Toss Autopilot] 📂 [신림고시촌점] '레몬차' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.609] [info]  [Toss Autopilot] 📂 [신림고시촌점] '허니레몬블랙티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.609] [info]  [Toss Autopilot] 📂 [신림고시촌점] '레몬얼그레이티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.609] [info]  [Toss Autopilot] 📂 [신림고시촌점] '딸기레몬얼그레이티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.610] [info]  [Toss Autopilot] 📂 [신림고시촌점] '딸기티' 카테고리 1:1 직통 이동 완료: 티 ➔ 티/봉투
+[2026-12-21 03:32:27.858] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 신림고시촌점 — 총 73종 가격·메뉴명 동기화 완료
+[2026-12-21 03:32:27.861] [info]  [Toss Autopilot] 📋 [신림고시촌점] 총 73개 상품 포착 (수정 대상: 0개)
+[2026-12-21 03:32:27.862] [info]  [Toss Autopilot] ✅ [신림고시촌점] 본사 대시보드(/b/798) Direct REST API 초고속 직통 반영 완료 (12건 즉시 반영, 추가 UI 수정 대상 0개)
+[2026-12-21 03:32:28.641] [info]  [Toss Autopilot] 🔧 [옵션 그룹 & 상품 연결 자동화] [신림고시촌점] 4대 표준 옵션(컵/원두/농도/옵션) 노출(O) 및 연결 상품 동기화...
+[2026-12-21 03:32:29.286] [info]  [Toss Autopilot] 🔎 [옵션 API 점검 진단] {"href":"/b/798/home","status":[200,200,200],"errs":[],"synced":["컵","원두","농도","옵션"]}
+[2026-12-21 03:32:29.289] [info]  [Toss Autopilot] ✅ 옵션 그룹 '컵' 정상 확인 (선택지: 2개, 코드: HT,IC, 연결된 상품: 43개, 노출: O)
+[2026-12-21 03:32:29.292] [info]  [Toss Autopilot] ✅ 옵션 그룹 '원두' 정상 확인 (선택지: 2개, 코드: SD,DC, 연결된 상품: 0개, 노출: X)
+[2026-12-21 03:32:29.294] [info]  [Toss Autopilot] ✅ 옵션 그룹 '농도' 정상 확인 (선택지: 2개, 코드: LT,1S, 연결된 상품: 20개, 노출: O)
+[2026-12-21 03:32:29.299] [info]  [Toss Autopilot] ✅ 옵션 그룹 '옵션' 정상 확인 (선택지: 2개, 코드: SU,HZ, 연결된 상품: 2개, 노출: O)
+[2026-12-21 03:32:29.892] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 신림고시촌점 — 총 73종 가격·메뉴명 동기화 완료
+[2026-12-21 03:32:30.020] [info]  [Toss Autopilot] ✅ [2차 사진 누락 자동 검수] [신림고시촌점] 이미지 누락 0건 (100% 정상 등록 확인 완료!)
+[2026-12-21 03:32:30.021] [info]  [Toss Autopilot] 🔍 [2차 무결점 1:1 전수검수 #1] [신림고시촌점] 토스 실제 등록 카탈로그 재조회 및 6대 게이트 1:1 정합 대조 중...
+[2026-12-21 03:32:30.150] [info]  [Toss Autopilot] 🧹 [2차 검수 Gate ②] 미사용 원두/시럽 잔존 상품 11종 포착 ➔ 즉시 2차 DELETE/미노출 집행!
+[2026-12-21 03:32:30.937] [info]  [Toss Autopilot] 🔧 [2차 검수 보정 #1] 누락 품목 0종 발견 () ➔ 즉시 초고속 API 재생성 중...
+[2026-12-21 03:32:31.069] [info]  [Toss Autopilot] 🔧 [옵션 그룹 & 상품 연결 자동화] [신림고시촌점] 4대 표준 옵션(컵/원두/농도/옵션) 노출(O) 및 연결 상품 동기화...
+[2026-12-21 03:32:31.806] [info]  [Toss Autopilot] 🔎 [옵션 API 점검 진단] {"href":"/b/798/home","status":[200,200,200],"errs":[],"synced":["컵","원두","농도","옵션"]}
+[2026-12-21 03:32:31.809] [info]  [Toss Autopilot] ✅ 옵션 그룹 '컵' 정상 확인 (선택지: 2개, 코드: HT,IC, 연결된 상품: 32개, 노출: O)
+[2026-12-21 03:32:31.812] [info]  [Toss Autopilot] ✅ 옵션 그룹 '원두' 정상 확인 (선택지: 2개, 코드: SD,DC, 연결된 상품: 0개, 노출: X)
+[2026-12-21 03:32:31.817] [info]  [Toss Autopilot] ✅ 옵션 그룹 '농도' 정상 확인 (선택지: 2개, 코드: LT,1S, 연결된 상품: 20개, 노출: O)
+[2026-12-21 03:32:31.821] [info]  [Toss Autopilot] ✅ 옵션 그룹 '옵션' 정상 확인 (선택지: 2개, 코드: SU,HZ, 연결된 상품: 2개, 노출: O)
+[2026-12-21 03:32:32.152] [info]  [Toss Autopilot] 🔍 [2차 무결점 1:1 전수검수 #2] [신림고시촌점] 토스 실제 등록 카탈로그 재조회 및 6대 게이트 1:1 정합 대조 중...
+[2026-12-21 03:32:32.732] [info]  [Toss Autopilot] 🔧 [2차 검수 보정 #2] 누락 품목 11종 발견 (복숭아티, 밀크티, 딸기밀크티, 얼그레이티, 자몽차, 허니자몽블랙티, 레몬차, 허니레몬블랙티, 레몬얼그레이티, 딸기레몬얼그레이티, 딸기티) ➔ 즉시 초고속 API 재생성 중...
+[2026-12-21 03:32:33.138] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '복숭아티' (티, 2200원, 순번=2) 추가 성공!
+[2026-12-21 03:32:33.439] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '밀크티' (티, 3300원, 순번=3) 추가 성공!
+[2026-12-21 03:32:33.687] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '딸기밀크티' (티, 3300원, 순번=4) 추가 성공!
+[2026-12-21 03:32:33.956] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '얼그레이티' (티, 2800원, 순번=5) 추가 성공!
+[2026-12-21 03:32:34.212] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '자몽차' (티, 2500원, 순번=6) 추가 성공!
+[2026-12-21 03:32:34.445] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '허니자몽블랙티' (티, 2900원, 순번=7) 추가 성공!
+[2026-12-21 03:32:34.702] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '레몬차' (티, 2500원, 순번=8) 추가 성공!
+[2026-12-21 03:32:34.951] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '허니레몬블랙티' (티, 2900원, 순번=9) 추가 성공!
+[2026-12-21 03:32:35.186] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '레몬얼그레이티' (티, 3200원, 순번=10) 추가 성공!
+[2026-12-21 03:32:35.475] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '딸기레몬얼그레이티' (티, 2800원, 순번=11) 추가 성공!
+[2026-12-21 03:32:35.710] [info]  [Toss Autopilot] ✅ [2차 API 보정완료 #2] '딸기티' (티, 2500원, 순번=12) 추가 성공!
+[2026-12-21 03:32:35.910] [info]  [Toss Autopilot] 🔧 [옵션 그룹 & 상품 연결 자동화] [신림고시촌점] 4대 표준 옵션(컵/원두/농도/옵션) 노출(O) 및 연결 상품 동기화...
+[2026-12-21 03:32:37.155] [info]  [Toss Autopilot] 🔎 [옵션 API 점검 진단] {"href":"/b/798/home","status":[200,200,200],"errs":[],"synced":["원두","농도","옵션","컵"]}
+[2026-12-21 03:32:37.155] [info]  [Toss Autopilot] ⚡ [옵션 상품 연결 API 직통 정합] 총 11건의 옵션 연결/해제를 모달 없이 API로 즉시 완료했습니다!
+[2026-12-21 03:32:37.157] [info]  [Toss Autopilot] ✅ 옵션 그룹 '컵' 정상 확인 (선택지: 2개, 코드: HT,IC, 연결된 상품: 43개, 노출: O)
+[2026-12-21 03:32:37.160] [info]  [Toss Autopilot] ✅ 옵션 그룹 '원두' 정상 확인 (선택지: 2개, 코드: SD,DC, 연결된 상품: 0개, 노출: X)
+[2026-12-21 03:32:37.163] [info]  [Toss Autopilot] ✅ 옵션 그룹 '농도' 정상 확인 (선택지: 2개, 코드: LT,1S, 연결된 상품: 20개, 노출: O)
+[2026-12-21 03:32:37.167] [info]  [Toss Autopilot] ✅ 옵션 그룹 '옵션' 정상 확인 (선택지: 2개, 코드: SU,HZ, 연결된 상품: 2개, 노출: O)
+[2026-12-21 03:32:37.572] [info]  [Toss Autopilot] 🔍 [2차 무결점 1:1 전수검수 #3] [신림고시촌점] 토스 실제 등록 카탈로그 재조회 및 6대 게이트 1:1 정합 대조 중...
+[2026-12-21 03:32:38.131] [info]  [Toss Autopilot] 🔍 [2차 무결점 전수 검증] 등록 누락 0건 · 미사용 잔존 0건 · 제조사 표준상품명 100% · 가격복원 100% 확인 완료!
+[2026-12-21 03:32:38.132] [info]  [Toss Autopilot] 🏆 [2차 무결점 1:1 전수검증 통과] [신림고시촌점] 총 73종 등록 확인 (원격제어 [관리자]: 15종 · 누락 0건 무결점 통과!)
+[2026-12-21 03:32:38.190] [info]  [Toss Autopilot] 📡 [2단계 키오스크 반영 완료] [신림고시촌점] 토스 키오스크 단말기 배포(deployments) 신호 전송 완료!
+[2026-12-21 03:32:38.425] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 신림고시촌점 — 총 73종 가격·메뉴명 동기화 완료
+[2026-12-21 03:32:38.426] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 03:32:38.426] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-21 03:32:38.426] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 03:32:38.427] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-21 03:32:38.427] [info]  [Toss Autopilot] • [매장 1] 신림고시촌점 (#716761): 총 84개 중 12개 수정 / 11개 신규추가 (2차 무결점 검증 통과)
+[2026-12-21 03:32:38.451] [info]  [Toss Autopilot] [토스POS 무재시작 유지] 키오스크 배포 및 로컬 캐시 반영 완료
+[2026-12-21 03:34:17.771] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=2번 시럽="카라멜" 목표=30ml 감지펄스=17(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:34:54.042] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=8번 시럽="바닐라" 목표=30ml 감지펄스=23(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:35:35.193] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=8번 시럽="바닐라" 목표=30ml 감지펄스=22(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:47:08.841] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=2번 시럽="카라멜" 목표=30ml 감지펄스=18(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:47:24.145] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=3번 시럽="오미자" 목표=30ml 감지펄스=35(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:47:45.566] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=3번 시럽="오미자" 목표=30ml 감지펄스=42(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:48:00.290] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=4번 시럽="녹차" 목표=30ml 감지펄스=16(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:48:22.756] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=5번 시럽="자몽" 목표=30ml 감지펄스=18(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:48:36.339] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=6번 시럽="설탕" 목표=30ml 감지펄스=20(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:48:51.740] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=7번 시럽="헤이즐넛" 목표=30ml 감지펄스=20(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:49:36.289] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=9번 시럽="레몬" 목표=30ml 감지펄스=21(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:49:51.106] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=10번 시럽="딸기" 목표=30ml 감지펄스=19(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:50:10.375] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=11번 시럽="복숭아" 목표=30ml 감지펄스=15(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 03:50:24.491] [info]  [Toss Autopilot] [품절추적][테스트페이지-시럽추출] 슬롯=12번 시럽="얼그레이" 목표=30ml 감지펄스=42(추정=30ml) | 판정=유량감지정상➔자동품절해제
+[2026-12-21 06:27:25.509] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=789967133508791729 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3000, paid=0, payments=0)
+[2026-12-21 06:27:29.466] [info]  [TOSS RAW ORDER] orderId=789967133508791729, orderKey=키오-003_adccd34c-e0d5-411e-88de-433b2047db91, pluginVersion=v3.6.7-universal, totalPrice=3000, items=[{"name":"아메리카노","productNo":"18769245","category":"Coffee","count":2,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":3000,"options":[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}]}]
+[2026-12-21 06:27:29.467] [info]  [TOSS PAYMENT DETAILS] orderId=789967133508791729, details={"approvedNo":"10401804","approvedAt":"2026-12-21 06:27:25","paymentKey":"3cglE05r9uyVrHgcs2v5R"}
+[2026-12-21 06:27:29.476] [info]  [TOSS ITEM RESOLVED] orderId=789967133508791729, item="아메리카노" (std="아메리카노", code=18769245) | rawOptions=[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}] ➔ resolved="HOT 아메리카노 (시그니처)" (GSH1002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT","280"]}
+[2026-12-21 06:29:19.478] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=789967133508791729 bill=789967133508791729 menuCount=2
+[2026-12-21 06:37:21.491] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=789969632701690652 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=1500, paid=0, payments=0)
+[2026-12-21 06:37:24.466] [info]  [TOSS RAW ORDER] orderId=789969632701690652, orderKey=키오-004_5fdcca2c-d0fa-42e4-b9d6-867ef6e6ba8c, pluginVersion=v3.6.7-universal, totalPrice=1500, items=[{"name":"아메리카노","productNo":"18769245","category":"Coffee","count":1,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":1500,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 06:37:24.466] [info]  [TOSS PAYMENT DETAILS] orderId=789969632701690652, details={"approvedNo":"85362179","approvedAt":"2026-12-21 06:37:19","paymentKey":"7o6cmvluVNNoGWWbgUJSu"}
+[2026-12-21 06:37:24.471] [info]  [TOSS ITEM RESOLVED] orderId=789969632701690652, item="아메리카노" (std="아메리카노", code=18769245) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5400"],"step4":["COLD","140"]}
+[2026-12-21 06:38:19.169] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=789969632701690652 bill=789969632701690652 menuCount=1
+[2026-12-21 09:54:51.476] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=790019333778026794 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=1500, paid=0, payments=0)
+[2026-12-21 09:54:54.460] [info]  [TOSS RAW ORDER] orderId=790019333778026794, orderKey=키오-005_cf2496a0-70ab-4708-b5a4-3a74bebe9e87, pluginVersion=v3.6.7-universal, totalPrice=1500, items=[{"name":"아메리카노","productNo":"18769245","category":"Coffee","count":1,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":1500,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 09:54:54.460] [info]  [TOSS PAYMENT DETAILS] orderId=790019333778026794, details={"approvedNo":"30058027","approvedAt":"2026-12-21 09:54:49","paymentKey":"rvjcUeHwiovKNv584cGtd"}
+[2026-12-21 09:54:54.464] [info]  [TOSS ITEM RESOLVED] orderId=790019333778026794, item="아메리카노" (std="아메리카노", code=18769245) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5400"],"step4":["COLD","140"]}
+[2026-12-21 09:55:50.314] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790019333778026794 bill=790019333778026794 menuCount=1
+[2026-12-21 10:02:20.612] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 핫패치 재기동 — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-21 10:02:21.238] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-21 10:02:30.586] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 11건: 토스 미등록 0건 · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 0건) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 10:07:26.799] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=790022502474010543 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=1500, paid=0, payments=0)
+[2026-12-21 10:07:37.733] [info]  [TOSS RAW ORDER] orderId=790022502474010543, orderKey=키오-006_ffc685d2-6bdf-4672-953c-295fe4b696e9, pluginVersion=v3.6.7-universal, totalPrice=1500, items=[{"name":"아메리카노(연하게)","productNo":"18790507","category":"Coffee","count":1,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":1500,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 10:07:37.734] [info]  [TOSS PAYMENT DETAILS] orderId=790022502474010543, details={"approvedNo":"30072355","approvedAt":"2026-12-21 10:07:33","paymentKey":"ATFhE9KpRJqJAqv2GMy0B"}
+[2026-12-21 10:07:37.745] [info]  [TOSS ITEM RESOLVED] orderId=790022502474010543, item="아메리카노(연하게)" (std="아메리카노(연하게)", code=18790507) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처) (연하게)" (GSI1001) steps={"step1":["CUP","ICE"],"step2":["COFFEE","46"],"step3":["ICE","5400"],"step4":["COLD","170"]}
+[2026-12-21 10:08:34.630] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790022502474010543 bill=790022502474010543 menuCount=1
+[2026-12-21 10:10:16.217] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=790023211139444975 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=1500, paid=0, payments=0)
+[2026-12-21 10:10:19.488] [info]  [TOSS RAW ORDER] orderId=790023211139444975, orderKey=키오-007_7bb2cb0f-c23f-4971-8ee7-44195c832ee5, pluginVersion=v3.6.7-universal, totalPrice=1500, items=[{"name":"아메리카노","productNo":"18769245","category":"Coffee","count":1,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":1500,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 10:10:19.488] [info]  [TOSS PAYMENT DETAILS] orderId=790023211139444975, details={"approvedNo":"30029002","approvedAt":"2026-12-21 10:10:15","paymentKey":"JStygAbR5OF79SMQ_wYXS"}
+[2026-12-21 10:10:19.493] [info]  [TOSS ITEM RESOLVED] orderId=790023211139444975, item="아메리카노" (std="아메리카노", code=18769245) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5400"],"step4":["COLD","140"]}
+[2026-12-21 10:11:09.214] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790023211139444975 bill=790023211139444975 menuCount=1
+[2026-12-21 10:52:18.332] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=790033786875657022 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3000, paid=0, payments=0)
+[2026-12-21 10:52:22.395] [info]  [TOSS RAW ORDER] orderId=790033786875657022, orderKey=키오-008_104b5068-3d32-4e59-aabc-c9f3f1e43d50, pluginVersion=v3.6.7-universal, totalPrice=3000, items=[{"name":"아메리카노","productNo":"18769245","category":"Coffee","count":2,"basePrice":1500,"optionPrice":0,"unitPrice":1500,"totalPrice":3000,"options":[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}]}]
+[2026-12-21 10:52:22.396] [info]  [TOSS PAYMENT DETAILS] orderId=790033786875657022, details={"approvedNo":"00665704","approvedAt":"2026-12-21 10:52:18","paymentKey":"SAzoJIiu_HmNFhGqDpZe-"}
+[2026-12-21 10:52:22.399] [info]  [TOSS ITEM RESOLVED] orderId=790033786875657022, item="아메리카노" (std="아메리카노", code=18769245) | rawOptions=[{"optionName":"ICE","optionCode":"1958072","price":0,"quantity":1}] ➔ resolved="ICE 아메리카노 (시그니처)" (GSI1002) steps={"step1":["CUP","ICE"],"step2":["COFFEE","60"],"step3":["ICE","5400"],"step4":["COLD","140"]}
+[2026-12-21 10:54:06.541] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790033786875657022 bill=790033786875657022 menuCount=2
+[2026-12-21 11:43:38.993] [info]  [TOSS RAW ORDER] orderId=790046709324971072, orderKey=키오-001_0093c856-d774-4d25-a419-69f24e9209af, pluginVersion=v3.6.7-universal, totalPrice=3000, items=[{"name":"카페라떼(디카페인)","productNo":"18881842","category":"디카페인","count":1,"basePrice":3000,"optionPrice":0,"unitPrice":3000,"totalPrice":3000,"options":[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}]}]
+[2026-12-21 11:43:38.994] [info]  [TOSS PAYMENT DETAILS] orderId=790046709324971072, details={"approvedNo":"16872048","approvedAt":"2026-12-21 11:43:35","paymentKey":"01MAB7Q8HRSA251B8K5CR0ZS7R"}
+[2026-12-21 11:43:38.997] [info]  [TOSS ITEM RESOLVED] orderId=790046709324971072, item="카페라떼(디카페인)" (std="카페라떼(디카페인)", code=18881842) | rawOptions=[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1}] ➔ resolved="HOT 카페라떼 (디카페인)" (GNH2001) steps={"step1":["CUP","HOT"],"step2":["COFFEE","61"],"step3":["HOT_MILK","280"]}
+[2026-12-21 11:45:44.431] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790046709324971072 bill=790046709324971072 menuCount=1
+[2026-12-21 12:29:51.994] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=790058343086843561 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3500, paid=0, payments=0)
+[2026-12-21 12:29:55.961] [info]  [TOSS RAW ORDER] orderId=790058343086843561, orderKey=키오-009_49d13106-f4a4-41ca-92a6-8d7437617e6c, pluginVersion=v3.6.7-universal, totalPrice=3500, items=[{"name":"카페라떼(디카페인)","productNo":"18881842","category":"디카페인","count":1,"basePrice":3000,"optionPrice":500,"unitPrice":3500,"totalPrice":3500,"options":[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1},{"optionName":"샷추가","optionCode":"1958076","price":500,"quantity":1}]}]
+[2026-12-21 12:29:55.961] [info]  [TOSS PAYMENT DETAILS] orderId=790058343086843561, details={"approvedNo":"30089299","approvedAt":"2026-12-21 12:29:50","paymentKey":"DrKCtOI7YgvJKvk2NePs7"}
+[2026-12-21 12:29:55.964] [info]  [TOSS ITEM RESOLVED] orderId=790058343086843561, item="카페라떼(디카페인)" (std="카페라떼(디카페인)", code=18881842) | rawOptions=[{"optionName":"HOT","optionCode":"1958071","price":0,"quantity":1},{"optionName":"샷추가","optionCode":"1958076","price":500,"quantity":1}] ➔ resolved="HOT 카페라떼 (디카페인) (샷추가)" (GNH2002) steps={"step1":["CUP","HOT"],"step2":["COFFEE","91"],"step3":["HOT_MILK","260"]}
+[2026-12-21 12:32:17.537] [info]  [toss] event=order.completed status=success source=toss virtual=off mode=order orderId=790058343086843561 bill=790058343086843561 menuCount=1
+[2026-12-21 12:51:30.255] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797825089943 bill=0000 menuCount=1 mappings=[{"baseCode":"GNI1002","recipeCode":"GNI1002","matchedMenuName":"ICE_아메리카노_(디카페인)","stepsSummary":"CUP:ICE,_COFFEE:61,_ICE:5400,_COLD:140,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 12:52:22.890] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797825089943 bill=0000 menuCount=1
+[2026-12-21 13:10:57.603] [info]  [TOSS PLUGIN HEARTBEAT] pluginVersion=v3.6.7-universal, storeNo=
+[2026-12-21 13:10:59.251] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 63건: 토스 미등록 42건[말차샷라떼, 바나나샷라떼, 슈크림샷라떼] · 장착해제 노출 0건 · 품절차이 0건 · 가격차이 10건[바닐라카라멜샷라떼, 토피넛샷라떼, 바닐라카라멜샷라떼(디카페인)]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:13:31.683] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 88건: 토스 미등록 35건[아샷추(제로슈가), 더블아샷추(제로슈가), 우베샷라떼] · 시럽미장착 노출 5건[카페모카, 초코라떼, 딸기초코라떼] · 비노출 노출 9건[아메리카노(디카페인), 더블아샷추(디카페인), 카페라떼(디카페인)] · 품절차이 5건[레몬에이드, 레몬딸기에이드, 허니레몬블랙에이드] · 가격차이 34건[아메리카노, 아메리카노(연하게), 바닐라라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:14:31.997] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797826471670 bill=0000 menuCount=1 mappings=[{"baseCode":"MAI4013","recipeCode":"MAI4013","matchedMenuName":"ICE_복숭아에이드","stepsSummary":"CUP:ICE,_ICE:6000,_SPARKLE:195,_복숭아:50,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 13:14:33.495] [error] [manual] event=order.failed status=failed stage=HARDWARE source=manual virtual=off mode=test orderId=INSTANT-1797826471670 bill=0000 menuCount=1 canceledRemainingMenus=0 error=HW물리검증_실패:_[INSTANT-1797826471670]_[ICE_복숭아에이드]_주문스텝3_실패
+[2026-12-21 13:14:59.018] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797826499011 bill=0000 menuCount=1 mappings=[{"baseCode":"MAI4013","recipeCode":"MAI4013","matchedMenuName":"ICE_복숭아에이드","stepsSummary":"CUP:ICE,_ICE:6000,_SPARKLE:195,_복숭아:50,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 13:15:17.300] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797826499011 bill=0000 menuCount=1
+[2026-12-21 13:16:08.394] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 트레이 종료 클릭 — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-21 13:16:08.409] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-21 13:16:20.128] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 53건: 토스 미등록 0건 · 시럽미장착 노출 5건[카페모카, 초코라떼, 딸기초코라떼] · 비노출 노출 9건[아메리카노(디카페인), 더블아샷추(디카페인), 카페라떼(디카페인)] · 품절차이 5건[레몬에이드, 레몬딸기에이드, 허니레몬블랙에이드] · 가격차이 34건[아메리카노, 아메리카노(연하게), 바닐라라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:17:16.192] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 앱 부팅 후 1회 표준상품명·매장환경 및 토스 4대 옵션 연결 무인 자동 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 78건: 토스 미등록 42건[말차샷라떼, 바나나샷라떼, 슈크림샷라떼] · 장착해제 노출 0건 · 품절차이 5건[레몬에이드, 레몬딸기에이드, 허니레몬블랙에이드] · 가격차이 31건[아메리카노, 아메리카노(연하게), 바닐라라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:18:31.447] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 매장환경(원두/컵/보드) 설정 변경 감지: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 54건: 토스 미등록 9건[슈크림샷라떼, 슈크림샷라떼(디카페인), 딸기슈크림라떼] · 시럽미장착 노출 22건[바닐라라떼, 아샷추, 더블아샷추] · 품절차이 3건[레몬에이드, 레몬딸기에이드, 레몬차] · 가격차이 20건[아메리카노, 아메리카노(연하게), 카페라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:18:35.751] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 표준 레시피·노출 상태 동기화 후 키오스크 차이 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 55건: 토스 미등록 10건[슈크림샷라떼, 슈크림샷라떼(디카페인), 딸기슈크림라떼] · 시럽미장착 노출 22건[바닐라라떼, 아샷추, 더블아샷추] · 품절차이 3건[레몬에이드, 레몬딸기에이드, 레몬차] · 가격차이 20건[아메리카노, 아메리카노(연하게), 카페라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:21:23.793] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797826883467 bill=0000 menuCount=1 mappings=[{"baseCode":"MDH1002","recipeCode":"MDH1002","matchedMenuName":"HOT_아메리카노_(딥리치)","stepsSummary":"CUP:HOT,_COFFEE:60,_HOT:340,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 13:21:48.524] [info]  [Toss Autopilot] ℹ️ [토스 반수동 안내] 표준 레시피·노출 상태 동기화 후 키오스크 차이 점검: 키오스크와의 차이 또는 옵션 점검 대상이 감지되었습니다. (미동기화 42건: 토스 미등록 10건[슈크림샷라떼, 슈크림샷라떼(디카페인), 딸기슈크림라떼] · 시럽미장착 노출 22건[바닐라라떼, 아샷추, 더블아샷추] · 품절차이 3건[레몬에이드, 레몬딸기에이드, 레몬차] · 가격차이 7건[아메리카노(연하게), 헤이즐넛아메리카노, 초코라떼]) [메뉴 관리] > [비교 분석 보기]에서 확인 후 반영해 주세요.
+[2026-12-21 13:22:14.406] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797826883467 bill=0000 menuCount=1
+[2026-12-21 13:22:29.483] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797826949163 bill=0000 menuCount=1 mappings=[{"baseCode":"GDH2001","recipeCode":"GDH2001","matchedMenuName":"HOT_카페라떼_(딥리치)","stepsSummary":"CUP:HOT,_COFFEE:60,_HOT_MILK:280,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 13:25:18.878] [info]  [manual] event=order.completed status=success source=manual virtual=off mode=test orderId=INSTANT-1797826949163 bill=0000 menuCount=1
+[2026-12-21 13:42:55.756] [info]  [Toss Autopilot] ======================================================================
+[2026-12-21 13:42:55.757] [info]  [Toss Autopilot] 🚀 [HASTE 토스 오토파일럿] 독립 프로세스 기동 (토스 키오스크 실제 등록 상품 목록 불러오기)
+[2026-12-21 13:42:55.757] [info]  [Toss Autopilot] 📂 실행 엔진: autopilot_bundle.cjs
+[2026-12-21 13:42:55.757] [info]  [Toss Autopilot] ======================================================================
+[2026-12-21 13:42:55.766] [info]  [Toss Autopilot] 💡 [비상 정지 안내] 실행 중 언제든 키보드 [F10], 브라우저 내 [⏹ 즉시 중지(ESC)], 또는 화면 [동기화 즉시 중지] 버튼으로 0.1초 만에 멈출 수 있습니다.
+[2026-12-21 13:42:56.026] [info]  [Toss Autopilot] 📌 파라미터 파일 로드 완료: C:\Users\EpisodeMINI\AppData\Roaming\haste_client3.3\temp_toss_params.json
+[2026-12-21 13:42:56.028] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 13:42:56.029] [info]  [Toss Autopilot] 🚀 [HASTE 토스 스마트 오토파일럿] 신림고시촌점 (한동민) 실행 시작
+[2026-12-21 13:42:56.029] [info]  [Toss Autopilot] 📱 대시보드: 010-3315-2525 / 개발자 이메일: banhada43@naver.com
+[2026-12-21 13:42:56.029] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 13:42:56.724] [info]  [Toss Autopilot] ⚡ [하이브리드 :7050 + 본사(/b/798) Pure-HTTP 직통 모드] "신림고시촌점" (#716761) — 본사 실서버 최신 카탈로그를 무브라우저 순수 HTTP로 직통 조회합니다.
+[2026-12-21 13:42:56.726] [info]  [Toss Autopilot] 🎯 [Zero-Browser 지점 즉시 매칭] "신림고시촌점" (#716761)
+[2026-12-21 13:42:56.727] [info]  [Toss Autopilot] 🏢 [본사 계정 세션 감지] 매장 상품 관리를 본사 화면(/b/798) 경로로 진행합니다.
+[2026-12-21 13:42:56.729] [info]  [Toss Autopilot] 🖼️ [음료 사진 디렉토리 연결 완료] C:\Users\EpisodeMINI\AppData\Roaming\haste_client3.3\toss_autopilot_runtime\menu_images
+[2026-12-21 13:42:56.729] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-21 13:42:56.729] [info]  [Toss Autopilot] 🏬 [1/1] "신림고시촌점" (#716761) 매장 작업 시작...
+[2026-12-21 13:42:56.730] [info]  [Toss Autopilot] --------------------------------------------------------------------------------
+[2026-12-21 13:42:56.913] [info]  [Toss Autopilot] 📦 [토스 실제 등록상품 수신 & 1:1 역동기화] 신림고시촌점 — 총 74종 가격·메뉴명 동기화 완료
+[2026-12-21 13:42:56.940] [info]  [Toss Autopilot] ✅ [신림고시촌점] 토스 키오스크 실제 등록 상품 총 74건 불러오기 완료!
+[2026-12-21 13:42:56.941] [info]  [Toss Autopilot] 🖼️ [사진 누락 검수] 전 품목 음료 사진 100% 등록 완료 (누락 0건)!
+[2026-12-21 13:42:56.941] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 13:42:56.941] [info]  [Toss Autopilot] 🎉 [전체 가맹점 순회 완료] 총 1개 매장 일괄 처리 완주!
+[2026-12-21 13:42:56.942] [info]  [Toss Autopilot] ================================================================================
+[2026-12-21 13:42:56.942] [info]  [Toss Autopilot] 📊 [매장별 처리 현황]
+[2026-12-21 13:42:56.942] [info]  [Toss Autopilot] • [매장 1] 신림고시촌점 (#716761): 총 74개 중 실제 등록상품 74건 불러오기 완료 (사진누락 0건)
+[2026-12-21 13:42:56.944] [info]  [Toss Autopilot] 🏁 [오토파일럿 프로세스 종료] 종료 코드: 0
+[2026-12-21 13:45:13.349] [info]  [manual] event=order.received status=success source=manual virtual=off mode=test orderId=INSTANT-1797828312924 bill=0000 menuCount=1 mappings=[{"baseCode":"GMI3026","recipeCode":"GMI3026","matchedMenuName":"ICE_바닐라카라멜라떼","stepsSummary":"CUP:ICE,_ICE:5300,_COLD_MILK:200,_바닐라:15,_카라멜:35,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE,_NONE:NONE"}] isTestBrew=true
+[2026-12-21 13:45:26.660] [error] [manual] event=order.failed status=failed stage=HARDWARE source=manual virtual=off mode=test orderId=INSTANT-1797828312924 bill=0000 menuCount=1 canceledRemainingMenus=0 syrupName=찬우유 error=찬우유_시럽_미추출_([INSTANT-1797828312924]_[ICE_바닐라카라멜라떼]_주문스텝4_실패_(찬우유_시럽_미추출_·_유량_미감지_확인_필요))
