@@ -1,0 +1,958 @@
+{
+  "storeNo": "010-7477-9363",
+  "storeName": "헤이스트 김포운양역점",
+  "reportedSymptom": "원클릭 로그전송",
+  "clientVersion": "3.3.3r27",
+  "uploadedAt": "2026-12-23T15:10:28.880Z",
+  "diagnostics": {
+    "isManualUpload": true,
+    "uploadTrigger": "MANUAL_UPLOAD",
+    "os": {
+      "platform": "win32",
+      "release": "10.0.19045",
+      "arch": "x64",
+      "totalMem": "7.45 GB",
+      "freeMem": "2.53 GB"
+    },
+    "db": {
+      "haste": "ok",
+      "lilly": "ok"
+    },
+    "license": {
+      "state": "approved",
+      "storeGrade": "운영위원회",
+      "expireDate": "2027-01-19",
+      "lastSuccessfulVerifiedAt": 1798038219414
+    },
+    "serialports": [
+      {
+        "name": "board1",
+        "port": "COM6",
+        "connected": true
+      },
+      {
+        "name": "board2",
+        "port": "COM7",
+        "connected": true
+      }
+    ],
+    "wmfStatus": {
+      "machineName": "WMF",
+      "connected": true,
+      "lastActive": "2026.12.24 00:07:39",
+      "isWmfRebooting": false,
+      "tempWaterBoiler": 96,
+      "pressureSteamBoiler": null,
+      "milkTemp": "4",
+      "apiVersion": 40501,
+      "productName": "5000S+"
+    },
+    "tossPluginVersion": "v3.6.7-universal",
+    "tossPluginInstalledVersion": "3.6.7",
+    "syrupBoardAudit": {
+      "totalCount": 24,
+      "isSingleBoard": false,
+      "hasBoardPinmapMismatch": false,
+      "syrupBoardFaultReason": "",
+      "boardDisconnectedSyrups": [],
+      "isAllFresh": false,
+      "isAllOk": false,
+      "hasFault": true,
+      "faultCount": 2,
+      "faultItems": [
+        {
+          "name": "자두",
+          "slotNo": 17,
+          "protocol": "SIRUP17",
+          "failedAt": 1797858152119,
+          "reason": "토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+          "affectedMenus": [
+            "플럼바닐라라떼",
+            "자두에이드",
+            "플럼피치에이드",
+            "자두차"
+          ],
+          "affectedMenuDetails": [
+            {
+              "name": "플럼바닐라라떼",
+              "productNo": "MMI3033",
+              "temp": "ICE"
+            },
+            {
+              "name": "자두에이드",
+              "productNo": "MAI4007",
+              "temp": "ICE"
+            },
+            {
+              "name": "플럼피치에이드",
+              "productNo": "MAI4018",
+              "temp": "ICE"
+            },
+            {
+              "name": "자두차",
+              "productNo": "MTI5012",
+              "temp": "ICE"
+            }
+          ]
+        },
+        {
+          "name": "카라멜",
+          "slotNo": 18,
+          "protocol": "SIRUP18",
+          "failedAt": 1798037637307,
+          "reason": "토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+          "affectedMenus": [
+            "카라멜마끼아또",
+            "군고구마카라멜라떼",
+            "바나나카라멜라떼",
+            "바닐라카라멜라떼",
+            "오렌지카라멜라떼",
+            "카라멜헤이즐넛",
+            "우베마끼야또",
+            "바닐라카라멜샷라떼",
+            "토피넛라떼",
+            "토피넛샷라떼"
+          ],
+          "affectedMenuDetails": [
+            {
+              "name": "카라멜마끼아또",
+              "productNo": "MSI2005",
+              "temp": "ICE"
+            },
+            {
+              "name": "군고구마카라멜라떼",
+              "productNo": "MMI3018",
+              "temp": "ICE"
+            },
+            {
+              "name": "바나나카라멜라떼",
+              "productNo": "MMI3024",
+              "temp": "ICE"
+            },
+            {
+              "name": "바닐라카라멜라떼",
+              "productNo": "MMI3026",
+              "temp": "ICE"
+            },
+            {
+              "name": "오렌지카라멜라떼",
+              "productNo": "MMI3030",
+              "temp": "ICE"
+            },
+            {
+              "name": "카라멜헤이즐넛",
+              "productNo": "MMI3032",
+              "temp": "ICE"
+            },
+            {
+              "name": "우베마끼야또",
+              "productNo": "MSI9034",
+              "temp": "ICE"
+            },
+            {
+              "name": "바닐라카라멜샷라떼",
+              "productNo": "MSI9045",
+              "temp": "ICE"
+            },
+            {
+              "name": "토피넛라떼",
+              "productNo": "MMI9046",
+              "temp": "ICE"
+            },
+            {
+              "name": "토피넛샷라떼",
+              "productNo": "MSI9047",
+              "temp": "ICE"
+            }
+          ]
+        }
+      ],
+      "timeFallbackSlots": [],
+      "lastAutoSoldOutReport": null,
+      "flowDiscrepancy": {
+        "totalActiveSlots": 22,
+        "maxSlots": 24,
+        "isSingleBoard": false,
+        "measuredCount": 16,
+        "discrepancyCount": 2,
+        "pulseDiscrepancyCount": 2,
+        "ratioUnsettledCount": 0,
+        "items": [
+          {
+            "slotNo": 8,
+            "protocol": "SIRUP8",
+            "syrupName": "딸기",
+            "ratio": 0.5,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 25,
+            "goalPulses": 13,
+            "actualPulses": 17,
+            "estimatedPhysicalMl": 34,
+            "pulseDiffPct": 31,
+            "physicalMlDiffPct": 36,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797862169750,
+            "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+            "shortBadgeText": "딸기 +31%"
+          },
+          {
+            "slotNo": 6,
+            "protocol": "SIRUP6",
+            "syrupName": "설탕",
+            "ratio": 0.67,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 10,
+            "goalPulses": 7,
+            "actualPulses": 9,
+            "estimatedPhysicalMl": 13.4,
+            "pulseDiffPct": 29,
+            "physicalMlDiffPct": 34,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797992673616,
+            "detailText": "6번 [설탕] 레시피 10ml (목표 7펄스 ↔ 유량계 실측 9펄스, +29%)",
+            "shortBadgeText": "설탕 +29%"
+          }
+        ],
+        "worstItem": {
+          "slotNo": 8,
+          "protocol": "SIRUP8",
+          "syrupName": "딸기",
+          "ratio": 0.5,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 25,
+          "goalPulses": 13,
+          "actualPulses": 17,
+          "estimatedPhysicalMl": 34,
+          "pulseDiffPct": 31,
+          "physicalMlDiffPct": 36,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1797862169750,
+          "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+          "shortBadgeText": "딸기 +31%"
+        },
+        "lastMeasuredAt": 1798038186705,
+        "summaryText": "24종 시럽 중 2구(8번 딸기, 6번 설탕) 유량계 실측 오차 감지"
+      },
+      "flowDiscrepancyCount": 2,
+      "flowDiscrepancyItems": [
+        {
+          "slotNo": 8,
+          "protocol": "SIRUP8",
+          "syrupName": "딸기",
+          "ratio": 0.5,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 25,
+          "goalPulses": 13,
+          "actualPulses": 17,
+          "estimatedPhysicalMl": 34,
+          "pulseDiffPct": 31,
+          "physicalMlDiffPct": 36,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1797862169750,
+          "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+          "shortBadgeText": "딸기 +31%"
+        },
+        {
+          "slotNo": 6,
+          "protocol": "SIRUP6",
+          "syrupName": "설탕",
+          "ratio": 0.67,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 10,
+          "goalPulses": 7,
+          "actualPulses": 9,
+          "estimatedPhysicalMl": 13.4,
+          "pulseDiffPct": 29,
+          "physicalMlDiffPct": 34,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1797992673616,
+          "detailText": "6번 [설탕] 레시피 10ml (목표 7펄스 ↔ 유량계 실측 9펄스, +29%)",
+          "shortBadgeText": "설탕 +29%"
+        }
+      ],
+      "midStallReport": {
+        "stallSlotCount": 0,
+        "items": [],
+        "worstItem": null,
+        "summaryText": "5~6초 유량 정체 누적 0건"
+      },
+      "midStallCount": 0,
+      "midStallItems": [],
+      "stagnantCount": 16,
+      "stagnantItems": [
+        {
+          "name": "초코",
+          "elapsedHours": 49
+        },
+        {
+          "name": "오렌지",
+          "elapsedHours": 26
+        },
+        {
+          "name": "군고구마",
+          "elapsedHours": 44
+        },
+        {
+          "name": "흑당",
+          "elapsedHours": 36
+        },
+        {
+          "name": "설탕",
+          "elapsedHours": 74
+        },
+        {
+          "name": "말차 시럽",
+          "elapsedHours": 36
+        },
+        {
+          "name": "딸기",
+          "elapsedHours": 48
+        },
+        {
+          "name": "레몬",
+          "elapsedHours": 48
+        },
+        {
+          "name": "오미자",
+          "elapsedHours": 48
+        },
+        {
+          "name": "우베",
+          "elapsedHours": 36
+        },
+        {
+          "name": "얼그레이",
+          "elapsedHours": 28
+        },
+        {
+          "name": "청포도",
+          "elapsedHours": 26
+        },
+        {
+          "name": "바닐라",
+          "elapsedHours": 26
+        },
+        {
+          "name": "자두",
+          "elapsedHours": 50
+        },
+        {
+          "name": "헤이즐넛",
+          "elapsedHours": 72
+        },
+        {
+          "name": "복숭아",
+          "elapsedHours": 28
+        }
+      ],
+      "activeCount": 22,
+      "list": [
+        {
+          "slotNo": 1,
+          "name": "초코",
+          "protocol": "SIRUP1",
+          "valveMotor": "sirub1Pump",
+          "flowSensor": "sirub1FlowSensor",
+          "lastDispensedAt": 1797860458331,
+          "elapsedHours": 49,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 2,
+          "name": "오렌지",
+          "protocol": "SIRUP2",
+          "valveMotor": "sirub2Pump",
+          "flowSensor": "sirub2FlowSensor",
+          "lastDispensedAt": 1797944892225,
+          "elapsedHours": 26,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 3,
+          "name": "군고구마",
+          "protocol": "SIRUP3",
+          "valveMotor": "sirub3Pump",
+          "flowSensor": "sirub3FlowSensor",
+          "lastDispensedAt": 1797877348111,
+          "elapsedHours": 44,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 4,
+          "name": "흑당",
+          "protocol": "SIRUP4",
+          "valveMotor": "sirub4Pump",
+          "flowSensor": "sirub4FlowSensor",
+          "lastDispensedAt": 1797908570553,
+          "elapsedHours": 36,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 5,
+          "name": "자몽",
+          "protocol": "SIRUP5",
+          "valveMotor": "sirub5Pump",
+          "flowSensor": "sirub5FlowSensor",
+          "lastDispensedAt": 1798030941941,
+          "elapsedHours": 2,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 6,
+          "name": "설탕",
+          "protocol": "SIRUP6",
+          "valveMotor": "sirub6Pump",
+          "flowSensor": "sirub6FlowSensor",
+          "lastDispensedAt": 1797771618116,
+          "elapsedHours": 74,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false,
+          "flowDiscrepancy": {
+            "slotNo": 6,
+            "protocol": "SIRUP6",
+            "syrupName": "설탕",
+            "ratio": 0.67,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 10,
+            "goalPulses": 7,
+            "actualPulses": 9,
+            "estimatedPhysicalMl": 13.4,
+            "pulseDiffPct": 29,
+            "physicalMlDiffPct": 34,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797992673616,
+            "detailText": "6번 [설탕] 레시피 10ml (목표 7펄스 ↔ 유량계 실측 9펄스, +29%)",
+            "shortBadgeText": "설탕 +29%"
+          }
+        },
+        {
+          "slotNo": 7,
+          "name": "말차 시럽",
+          "protocol": "SIRUP7",
+          "valveMotor": "sirub7Pump",
+          "flowSensor": "sirub7FlowSensor",
+          "lastDispensedAt": 1797908572256,
+          "elapsedHours": 36,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 8,
+          "name": "딸기",
+          "protocol": "SIRUP8",
+          "valveMotor": "sirub8Pump",
+          "flowSensor": "sirub8FlowSensor",
+          "lastDispensedAt": 1797862169746,
+          "elapsedHours": 48,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false,
+          "flowDiscrepancy": {
+            "slotNo": 8,
+            "protocol": "SIRUP8",
+            "syrupName": "딸기",
+            "ratio": 0.5,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 25,
+            "goalPulses": 13,
+            "actualPulses": 17,
+            "estimatedPhysicalMl": 34,
+            "pulseDiffPct": 31,
+            "physicalMlDiffPct": 36,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797862169750,
+            "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+            "shortBadgeText": "딸기 +31%"
+          }
+        },
+        {
+          "slotNo": 9,
+          "name": "레몬",
+          "protocol": "SIRUP9",
+          "valveMotor": "sirub9Pump",
+          "flowSensor": "sirub9FlowSensor",
+          "lastDispensedAt": 1797862171373,
+          "elapsedHours": 48,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 10,
+          "name": "오미자",
+          "protocol": "SIRUP10",
+          "valveMotor": "sirub10Pump",
+          "flowSensor": "sirub10FlowSensor",
+          "lastDispensedAt": 1797865374999,
+          "elapsedHours": 48,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 11,
+          "name": "우베",
+          "protocol": "SIRUP11",
+          "valveMotor": "sirub11Pump",
+          "flowSensor": "sirub11FlowSensor",
+          "lastDispensedAt": 1797908574070,
+          "elapsedHours": 36,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 12,
+          "name": "얼그레이",
+          "protocol": "SIRUP12",
+          "valveMotor": "sirub19Pump",
+          "flowSensor": "sirub19FlowSensor",
+          "lastDispensedAt": 1797935832403,
+          "elapsedHours": 28,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 13,
+          "name": "바나나",
+          "protocol": "SIRUP13",
+          "valveMotor": "sirub13Pump",
+          "flowSensor": "sirub13FlowSensor",
+          "lastDispensedAt": 1798038186687,
+          "elapsedHours": 0,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 14,
+          "name": "청포도",
+          "protocol": "SIRUP14",
+          "valveMotor": "sirub14Pump",
+          "flowSensor": "sirub14FlowSensor",
+          "lastDispensedAt": 1797943207523,
+          "elapsedHours": 26,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 15,
+          "name": "바닐라",
+          "protocol": "SIRUP15",
+          "valveMotor": "sirub15Pump",
+          "flowSensor": "sirub15FlowSensor",
+          "lastDispensedAt": 1797943240941,
+          "elapsedHours": 26,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 16,
+          "name": "녹차",
+          "protocol": "SIRUP16",
+          "valveMotor": "sirub16Pump",
+          "flowSensor": "sirub16FlowSensor",
+          "lastDispensedAt": 1798035974826,
+          "elapsedHours": 0,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 17,
+          "name": "자두",
+          "protocol": "SIRUP17",
+          "valveMotor": "sirub17Pump",
+          "flowSensor": "sirub17FlowSensor",
+          "lastDispensedAt": 1797858151888,
+          "elapsedHours": 50,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": true,
+          "faultReason": "토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+          "faultAt": 1797858152119
+        },
+        {
+          "slotNo": 18,
+          "name": "카라멜",
+          "protocol": "SIRUP18",
+          "valveMotor": "sirub18Pump",
+          "flowSensor": "sirub18FlowSensor",
+          "lastDispensedAt": 1798037637145,
+          "elapsedHours": 0,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": true,
+          "faultReason": "토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+          "faultAt": 1798037637307
+        },
+        {
+          "slotNo": 19,
+          "name": "헤이즐넛",
+          "protocol": "SIRUP19",
+          "valveMotor": "sirub12Pump",
+          "flowSensor": "sirub12FlowSensor",
+          "lastDispensedAt": 1797776641878,
+          "elapsedHours": 72,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 20,
+          "name": "샤인 원액",
+          "protocol": "SIRUP20",
+          "valveMotor": "sirub20Pump",
+          "flowSensor": "sirub20FlowSensor",
+          "lastDispensedAt": 1798037649516,
+          "elapsedHours": 0,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 21,
+          "name": "홍차",
+          "protocol": "SIRUP21",
+          "valveMotor": "sirub21Pump",
+          "flowSensor": "sirub21FlowSensor",
+          "lastDispensedAt": 1798033625459,
+          "elapsedHours": 1,
+          "isStagnant": false,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 22,
+          "name": "복숭아",
+          "protocol": "SIRUP22",
+          "valveMotor": "sirub22Pump",
+          "flowSensor": "sirub22FlowSensor",
+          "lastDispensedAt": 1797935831428,
+          "elapsedHours": 28,
+          "isStagnant": true,
+          "isUnused": false,
+          "hasFault": false
+        },
+        {
+          "slotNo": 23,
+          "name": "사용안함",
+          "protocol": "SIRUP23",
+          "valveMotor": "sirub23Pump",
+          "flowSensor": "sirub23FlowSensor",
+          "lastDispensedAt": 0,
+          "elapsedHours": 12,
+          "isStagnant": false,
+          "isUnused": true,
+          "hasFault": false
+        },
+        {
+          "slotNo": 24,
+          "name": "시럽24",
+          "protocol": "SIRUP24",
+          "valveMotor": "extraSyrupPump",
+          "flowSensor": "extraSyrupFlowSensor",
+          "lastDispensedAt": 0,
+          "elapsedHours": 12,
+          "isStagnant": false,
+          "isUnused": true,
+          "hasFault": false
+        }
+      ]
+    },
+    "storePricingAndCatalogAudit": {
+      "storeEnv": {
+        "cupSize": "MIX_MV_ICE_G_HOT",
+        "pricingTier": "STANDARD",
+        "useBeanOption": false,
+        "hopper1": "S",
+        "hopper2": "N",
+        "syrupBoardCount": "BOARD_2",
+        "machineType": "LILLY",
+        "lightOptionPriceDelta": -200,
+        "tossRestartAfterSync": false
+      },
+      "customPricesCount": 33,
+      "customPricesSample": {
+        "아메리카노 (시그니처)": 2500,
+        "아메리카노 (시그니처) (연하게)": 2500,
+        "바닐라라떼 (딥리치)": 3700,
+        "리얼 아샷추(제로슈가)(디카페인)": 4500,
+        "리얼 더블아샷추(제로슈가)(디카페인)": 5000,
+        "리얼 더블아샷추(제로슈가)(스페셜티)": 5000,
+        "리얼 아샷추(제로슈가)(스페셜티)": 4500,
+        "리얼 제주말차": 3500,
+        "리얼 복숭아에이드(제로슈가)": 3200,
+        "생과일 수박주스": 4000,
+        "카페라떼 (딥리치) (연하게)": 3200,
+        "아메리카노 (시그니처) (헤이즐넛)": 2800,
+        "아메리카노 (시그니처) (샷추가)": 2500,
+        "카라멜마끼아또 (딥리치)": 3700,
+        "녹차샷라떼 (딥리치)": 3700,
+        "리얼 복숭아티(제로슈가)": 3300,
+        "리얼 샤인머스캣 에이드": 3200,
+        "슈크림라떼": 3500,
+        "아메리카노 (디카페인) (연하게)": 2300,
+        "허쉬 초코쿠키": 1000,
+        "플럼피치에이드": 3200,
+        "GMH9037": 3600,
+        "GMH9007": 3500,
+        "MMI9037": 3800,
+        "GMH3002": 3500,
+        "GMH3021": 3500,
+        "HOT 딸기초코라떼": 3500,
+        "GMH9002": 3500,
+        "HOT 딸기바나나라떼": 3500,
+        "GMH9021": 3500,
+        "GMH9009": 3200,
+        "GTH9005": 3800,
+        "GTH9006": 2700
+      },
+      "activeMenuCount": {
+        "total": 419,
+        "customized": 0
+      },
+      "lastFetchedTossCatalog": {
+        "fetchedAt": "2026-12-23T15:02:20.569Z",
+        "storeName": "[621956] 헤이스트 (김포운양역점)",
+        "mid": "621956",
+        "itemCount": 146
+      }
+    },
+    "recentFaults": {
+      "totalFaultCount": 2,
+      "todayFaultCount": 0,
+      "yesterdayFaultCount": 2,
+      "incidentCount": 1,
+      "primaryPartLabel": "시럽 보드2 · 시럽 라인 (카라멜)",
+      "primarySymptom": "[카라멜(SIRUP18)] 시럽 보드(board2) 무응답·핀맵 불일치 또는 시럽 원액 부족이 감지되었습니다.",
+      "primaryInspectGuide": "1) [설정 ➔ 시리얼포트]에서 2번 시럽보드(board2) 연결 여부 및 1~12번(board1) 슬롯 배치를 확인하세요.\n2) 보드가 정상 연결된 경우 [카라멜] 시럽 통 잔량과 호스를 확인 후 [상태] 화면에서 [10ml 추출 확인]을 진행해 주세요.",
+      "primaryActionUrl": "/live",
+      "primaryActionLabel": "10ml 추출 확인",
+      "incidents": [
+        {
+          "key": "sirub:카라멜",
+          "domain": "sirub",
+          "partLabel": "시럽 보드2 · 시럽 라인 (카라멜)",
+          "symptom": "[카라멜(SIRUP18)] 시럽 보드(board2) 무응답·핀맵 불일치 또는 시럽 원액 부족이 감지되었습니다.",
+          "inspectGuide": "1) [설정 ➔ 시리얼포트]에서 2번 시럽보드(board2) 연결 여부 및 1~12번(board1) 슬롯 배치를 확인하세요.\n2) 보드가 정상 연결된 경우 [카라멜] 시럽 통 잔량과 호스를 확인 후 [상태] 화면에서 [10ml 추출 확인]을 진행해 주세요.",
+          "lastOccurredAt": 1798037637309,
+          "lastTimeText": "23:53",
+          "actionUrl": "/live",
+          "actionLabel": "10ml 추출 확인",
+          "count": 2
+        }
+      ],
+      "scannedAt": 1798038518818,
+      "systemHealth": {
+        "rssMb": 172.2,
+        "heapUsedMb": 29.3,
+        "heapTotalMb": 34.7,
+        "dbLatencyMs": 0.2,
+        "status": "OPTIMAL"
+      },
+      "wmfCleaningSummary": {
+        "isCleaningNow": false,
+        "isSystemCleaningNow": false,
+        "todayCleaningCount": 0,
+        "lastCleaningAt": null,
+        "lastCleaningTimeText": null,
+        "lastSystemCleanAt": "2026-12-23T02:01:48.298Z",
+        "lastSystemCleanMs": 1797991308298,
+        "lastSystemCleanTimeText": "12/23 11:01",
+        "hoursSinceLastSystemClean": 13,
+        "cleaningWarningStatus": "OK",
+        "recent3dRebootCount": 0,
+        "recent3dFailedDrinkCount": 0,
+        "recent3dReboots": [],
+        "cleaningLabel": "WMF 자동 세척·린싱 스케줄 정상 대기"
+      },
+      "unifiedTriage": {
+        "category": "HARDWARE_DISCONNECTED",
+        "title": "시럽/제어 보드 연결 또는 시럽 번호 설정을 확인해 주세요",
+        "rootCause": "제어보드(board1/board2) USB 연결이 흔들렸거나, 매장 시럽 보드 구성(12구/24구)과 시럽 번호 설정이 맞지 않습니다.",
+        "actionGuide": "1) [설정 ➔ 시리얼포트]에서 제어보드 연결 상태를 확인해 주세요.\n2) 시럽이 12개(1번 보드 단독)인 매장은 모든 사용 시럽이 1~12번 안에 설정되어 있는지 확인해 주세요.",
+        "severity": "CRITICAL",
+        "isSoftwareBug": false,
+        "analyzedAt": "2026-12-23T15:08:39.346Z",
+        "intelligenceVersion": "v3.3.3r27-AI-LV32",
+        "details": {
+          "failedComponent": "제어보드 (board1/board2) / 시럽 핀맵"
+        }
+      },
+      "flowDiscrepancyReport": {
+        "totalActiveSlots": 22,
+        "maxSlots": 24,
+        "isSingleBoard": false,
+        "measuredCount": 16,
+        "discrepancyCount": 2,
+        "pulseDiscrepancyCount": 2,
+        "ratioUnsettledCount": 0,
+        "items": [
+          {
+            "slotNo": 8,
+            "protocol": "SIRUP8",
+            "syrupName": "딸기",
+            "ratio": 0.5,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 25,
+            "goalPulses": 13,
+            "actualPulses": 17,
+            "estimatedPhysicalMl": 34,
+            "pulseDiffPct": 31,
+            "physicalMlDiffPct": 36,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797862169750,
+            "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+            "shortBadgeText": "딸기 +31%"
+          },
+          {
+            "slotNo": 6,
+            "protocol": "SIRUP6",
+            "syrupName": "설탕",
+            "ratio": 0.67,
+            "causeType": "PULSE_DISCREPANCY",
+            "severity": "warning",
+            "recipeMl": 10,
+            "goalPulses": 7,
+            "actualPulses": 9,
+            "estimatedPhysicalMl": 13.4,
+            "pulseDiffPct": 29,
+            "physicalMlDiffPct": 34,
+            "retryCount": 0,
+            "partialRescue": false,
+            "failed": false,
+            "recordedAt": 1797992673616,
+            "detailText": "6번 [설탕] 레시피 10ml (목표 7펄스 ↔ 유량계 실측 9펄스, +29%)",
+            "shortBadgeText": "설탕 +29%"
+          }
+        ],
+        "worstItem": {
+          "slotNo": 8,
+          "protocol": "SIRUP8",
+          "syrupName": "딸기",
+          "ratio": 0.5,
+          "causeType": "PULSE_DISCREPANCY",
+          "severity": "warning",
+          "recipeMl": 25,
+          "goalPulses": 13,
+          "actualPulses": 17,
+          "estimatedPhysicalMl": 34,
+          "pulseDiffPct": 31,
+          "physicalMlDiffPct": 36,
+          "retryCount": 0,
+          "partialRescue": false,
+          "failed": false,
+          "recordedAt": 1797862169750,
+          "detailText": "8번 [딸기] 레시피 25ml (목표 13펄스 ↔ 유량계 실측 17펄스, +31%)",
+          "shortBadgeText": "딸기 +31%"
+        },
+        "lastMeasuredAt": 1798038186705,
+        "summaryText": "24종 시럽 중 2구(8번 딸기, 6번 설탕) 유량계 실측 오차 감지"
+      },
+      "midStallReport": {
+        "stallSlotCount": 0,
+        "items": [],
+        "worstItem": null,
+        "summaryText": "5~6초 유량 정체 누적 0건"
+      },
+      "freshFlushNoticeNames": []
+    },
+    "orderComparison": {
+      "reportedSymptom": "원클릭 로그전송"
+    },
+    "aiTriageReport": {
+      "category": "RAW_MATERIAL_EMPTY",
+      "title": "시럽 소진 자동품절 유지 중 [자두, 카라멜]",
+      "rootCause": "[2단계 시럽 자동품절 상태] 현재 [자두: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요) / 카라멜: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)] 상태여서 관련 메뉴가 자동 품절(SOLD_OUT)로 보호 중입니다. (커피머신 및 제어보드 통신은 정상 작동 중)\n[품절·복구 추적 이력] 00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종) / 00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건",
+      "actionGuide": "1) [자두, 카라멜] 시럽 통에 원액을 보충한 뒤 [시럽 테스트] 또는 [세척]으로 정상 토출(유량센서 감지)을 확인하거나 [시럽 보충 확인 · 자동품절 해제] 버튼을 눌러 품절을 해제하세요.\n2) 시럽 보충 후 실제 키오스크 판매 재개를 위해 토스 포스 우측 상단 [파란색 키오스크 버튼 OFF ➔ ON] 확인을 눌러 적용해 주세요.",
+      "severity": "WARNING",
+      "isSoftwareBug": false,
+      "analyzedAt": "2026-12-23T15:08:39.398Z",
+      "intelligenceVersion": "v3.3.3r27-AI-LV32",
+      "details": {
+        "failedComponent": "시럽 자동품절 유지 중 (자두, 카라멜)",
+        "rawSnippet": "자두: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요) / 카라멜: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+        "tossPluginVersion": "v3.6.7-universal",
+        "isPluginOutdated": false,
+        "tossPluginInstalledVersion": "3.6.7",
+        "needsTossPosRestart": false,
+        "soldOutAuditTimeline": [
+          "00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종)",
+          "00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건"
+        ],
+        "soldOutAuditSummary": "00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종) ➔ 00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건",
+        "isManualUpload": true,
+        "uploadTrigger": "MANUAL_UPLOAD"
+      },
+      "isManualUpload": true,
+      "uploadTrigger": "MANUAL_UPLOAD"
+    }
+  },
+  "aiTriage": {
+    "category": "RAW_MATERIAL_EMPTY",
+    "title": "시럽 소진 자동품절 유지 중 [자두, 카라멜]",
+    "rootCause": "[2단계 시럽 자동품절 상태] 현재 [자두: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요) / 카라멜: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)] 상태여서 관련 메뉴가 자동 품절(SOLD_OUT)로 보호 중입니다. (커피머신 및 제어보드 통신은 정상 작동 중)\n[품절·복구 추적 이력] 00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종) / 00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건",
+    "actionGuide": "1) [자두, 카라멜] 시럽 통에 원액을 보충한 뒤 [시럽 테스트] 또는 [세척]으로 정상 토출(유량센서 감지)을 확인하거나 [시럽 보충 확인 · 자동품절 해제] 버튼을 눌러 품절을 해제하세요.\n2) 시럽 보충 후 실제 키오스크 판매 재개를 위해 토스 포스 우측 상단 [파란색 키오스크 버튼 OFF ➔ ON] 확인을 눌러 적용해 주세요.",
+    "severity": "WARNING",
+    "isSoftwareBug": false,
+    "analyzedAt": "2026-12-23T15:10:28.917Z",
+    "intelligenceVersion": "v3.3.3r25-AI-LV32",
+    "details": {
+      "failedComponent": "시럽 자동품절 유지 중 (자두, 카라멜)",
+      "rawSnippet": "자두: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요) / 카라멜: 토출 타임아웃 (시럽 교체 및 10ml 추출 시험 필요)",
+      "tossPluginVersion": "v3.6.7-universal",
+      "isPluginOutdated": false,
+      "tossPluginInstalledVersion": "3.6.7",
+      "needsTossPosRestart": false,
+      "soldOutAuditTimeline": [
+        "00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종)",
+        "00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건"
+      ],
+      "soldOutAuditSummary": "00:01:00 [토스엔진-입력] 매장=[621956] 헤이스트 (김포운양역점)(mid=621956) | 릴리전달_자동품절(24종)=[카라멜마끼아또, 군고구마카라멜라떼, 바나나카라멜라떼, 바닐라카라멜라떼, 오렌지카라멜라떼, 카라멜헤이즐넛, 우베마끼야또, 우베마끼아또, 바닐라카라멜샷라떼, 토피넛라떼, 토피넛샷라떼, MSI9034, MSI9045, MSI9047, MSI2005, 카라멜마끼아또(디카페인), 카라멜마끼아또디카페인, MNI2005, MMI9046, MMI3024, MMI3018, MMI3026, MMI3032, MMI3030] | 릴리전달_수동품절(0종)=[] | 명시적클릭(우베샷라떼(디카페인):ON_SALE, 우베마끼야또(디카페인):ON_SALE, 바닐라카라멜샷라떼(디카페인):ON_SALE, 토피넛샷라떼(디카페인):ON_SALE, 말차샷라떼(디카페인):ON_SALE, 바나나샷라떼(디카페인):ON_SALE, 군고구마샷라떼(디카페인):ON_SALE) | 금고보존_수동품절(0종) ➔ 00:01:00 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=변경없음 | 본사HTTP(/b/798)=변경없음 | 로컬키오스크캐시(7050)=변경없음 | 최종변경=0건",
+      "isManualUpload": true,
+      "uploadTrigger": "MANUAL_UPLOAD"
+    },
+    "isManualUpload": true,
+    "uploadTrigger": "MANUAL_UPLOAD"
+  }
+}
