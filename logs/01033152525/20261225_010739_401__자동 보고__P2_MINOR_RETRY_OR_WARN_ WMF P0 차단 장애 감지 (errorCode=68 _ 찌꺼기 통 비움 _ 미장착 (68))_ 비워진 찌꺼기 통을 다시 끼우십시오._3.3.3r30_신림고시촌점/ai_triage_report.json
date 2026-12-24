@@ -1,0 +1,20 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "찌꺼기통 비움(68) [WMF 9068 / errorCode=68] · 커피머신(WMF)",
+  "rootCause": "[1단계 주문서 확인] 단말기/토스 주문 접수 확인\n[2단계 레시피 대조] 머신 레시피 매칭 정상\n[3단계 하드웨어/통신 스텝 정밀 원인] 온수/정수 급수(0/196)는 정상 완료되었으나, WMF 커피 찌꺼기 통 비우기 / 미장착 에러(본체 화면코드 WMF 9068 · API errorCode=68)가 감지되어 커피 샷 추출이 중단되었습니다.",
+  "actionGuide": "1) 머신 하단 커피 찌꺼기 통을 꺼내 비우고, 내부 트레이와 센서 주변 원두 가루를 마른 행주로 청소해 주세요.\n2) 딸깍 소리가 나도록 찌꺼기 통을 끝까지 밀어 완전히 재장착한 뒤 본체 확인을 눌러 주세요.",
+  "severity": "CRITICAL",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-24T16:07:39.507Z",
+  "intelligenceVersion": "v3.3.3r25-AI-LV32",
+  "details": {
+    "failedComponent": "WMF 찌꺼기통 비움(68) (WMF 9068 / errorCode=68)",
+    "flowTarget": 196,
+    "flowCurrent": 0,
+    "rawSnippet": "[2026-12-25 01:07:39.910] [debug] [coffee] [coffee] event=hardware.error status=success machineName=Lilly_(WMF) command=startPushErrors returnvalue=0 errorCode=68 info=currentErrors errorText=비워진_찌꺼기_통을_다시_끼우십시오. time=1798127733 errorType=Clear",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.7",
+    "needsTossPosRestart": false
+  }
+}
