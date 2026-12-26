@@ -1,0 +1,34 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "시럽 보드(board2) 통신 무응답 / 12구·24구 시럽 핀맵 불일치",
+  "rootCause": "시럽 보드(board1/board2) 슬롯 구성이 불일치하며, 24구 매장의 2번 시럽 보드(board2) 미연결 상태에서 [얼그레이(SIRUP12), 바나나(SIRUP13), 청포도(SIRUP14), 바닐라(SIRUP15), 녹차(SIRUP16), 자두(SIRUP17), 카라멜(SIRUP18), 헤이즐넛(SIRUP19), 샤인 원액(SIRUP20), 홍차(SIRUP21), 복숭아(SIRUP22)] 시럽이 배정되어 있습니다. 2번 시럽 보드 연결을 확인하거나, 12구(보드 1개) 매장인 경우 [설정 ➔ 시럽] 상단에서 '12개 (보드 1개)'로 설정해 주세요.\n[품절·복구 추적 이력] 16:53:29 [토스엔진-복구전환] \"딸기초코라떼\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) / 16:53:29 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(11건) | 로컬키오스크캐시(7050)=성공(161건) | 최종변경=11건 / 16:53:31 [토스동기화-결과] 토스반영변경=0건 | 최종토스품절=0종 | 상태=성공(Exit 0)",
+  "actionGuide": "단순 시럽 원액 부족이 아닙니다. [설정 ➔ 시리얼포트]에서 시럽 보드(board1/board2) 연결 상태를 확인하고, 12구(board1) 매장인 경우 모든 사용 시럽(바닐라·말차 등)이 1~12번(SIRUP1~12, board1) 핀맵에 등록되어 있는지 점검하세요.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-26T09:32:00.592Z",
+  "intelligenceVersion": "v3.3.3r46-AI-LV33",
+  "details": {
+    "failedComponent": "시럽 보드 (board2)",
+    "boardStatus": "board1=OFF, board2=OFF (TX=0/RX=0)",
+    "autoCancelStatus": "SKIPPED_CUP_ERROR",
+    "autoCancelBadge": "[컵 단계 대기/에러 (환불 확인 제외)]",
+    "autoCancelDetail": "컵 거치대 미감지(Step 3) 및 픽업 대기(Step 5)는 기기 제조 불가가 아니므로 우선 현장 컵 상태를 확인해 주세요.",
+    "autoCancelOrderId": "781781167269943469",
+    "autoCancelMenuName": "아메리카노(ICE) 5개",
+    "tossPluginVersion": "v3.6.8-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.8",
+    "needsTossPosRestart": false,
+    "soldOutAuditTimeline": [
+      "16:53:29 [토스엔진-복구전환] \"레몬딸기에이드\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스엔진-복구전환] \"딸기밀크티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스엔진-복구전환] \"딸기티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스엔진-복구전환] \"딸기레몬얼그레이티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스엔진-복구전환] \"말차딸기라떼\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스엔진-복구전환] \"딸기초코라떼\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false)",
+      "16:53:29 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(11건) | 로컬키오스크캐시(7050)=성공(161건) | 최종변경=11건",
+      "16:53:31 [토스동기화-결과] 토스반영변경=0건 | 최종토스품절=0종 | 상태=성공(Exit 0)"
+    ],
+    "soldOutAuditSummary": "16:53:29 [토스엔진-복구전환] \"레몬딸기에이드\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스엔진-복구전환] \"딸기밀크티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스엔진-복구전환] \"딸기티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스엔진-복구전환] \"딸기레몬얼그레이티\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스엔진-복구전환] \"말차딸기라떼\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스엔진-복구전환] \"딸기초코라떼\" (기존=SOLD_OUT ➔ 변경=ON_SALE) | 사유=시럽 추출 정상 확인 (자동 품절 해제) (시럽복구=true, 점주수동해제=false, 오염정화=false) ➔ 16:53:29 [토스3대단말-동기화] 오케스트레이터(aggregate/bulk)=성공 | 본사HTTP(/b/798)=직통(11건) | 로컬키오스크캐시(7050)=성공(161건) | 최종변경=11건 ➔ 16:53:31 [토스동기화-결과] 토스반영변경=0건 | 최종토스품절=0종 | 상태=성공(Exit 0)"
+  }
+}
