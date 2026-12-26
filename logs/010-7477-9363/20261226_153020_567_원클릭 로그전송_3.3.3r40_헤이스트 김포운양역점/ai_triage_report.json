@@ -1,0 +1,26 @@
+{
+  "category": "RAW_MATERIAL_EMPTY",
+  "title": "시럽 소진 자동품절 유지 중 [딸기] · 최근 주문(15:25:05 '두쫀쿠') 정상 제조 완료",
+  "rootCause": "[1단계 주문서 및 제조 확인] 토스 키오스크 주문서(총 15건, 최근 주문 15:25:05 '두쫀쿠' ➔ 15:27:05 정상 제조 완료)는 정상 유입·제조되고 있습니다.\n[2단계 시럽 자동품절 상태] 현재 [딸기: [딸기] 시럽 미토출(원액 부족 의심)이 감지되었습니다. 시럽을 채운 뒤 [10ml 추출 확인]을 눌러주세요.] 상태여서 관련 메뉴가 자동 품절(SOLD_OUT)로 보호 중입니다. (커피머신 및 제어보드 통신은 정상 작동 중)\n[품절·복구 추적 이력] 15:20:53 [테스트페이지-시럽추출] 슬롯=8번 시럽=\"딸기\" 목표=70ml 감지펄스=0(추정=0ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)",
+  "actionGuide": "1) [딸기] 시럽 통에 원액을 보충한 뒤 [시럽 테스트] 또는 [세척]으로 정상 토출(유량센서 감지)을 확인하거나 [시럽 보충 확인 · 자동품절 해제] 버튼을 눌러 품절을 해제하세요.\n2) 시럽 보충 후 실제 키오스크 판매 재개를 위해 토스 포스 우측 상단 [파란색 키오스크 버튼 OFF ➔ ON] 확인을 눌러 적용해 주세요.",
+  "severity": "WARNING",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-26T06:30:20.713Z",
+  "intelligenceVersion": "v3.3.3r40-AI-LV33",
+  "details": {
+    "failedComponent": "시럽 자동품절 유지 중 (딸기)",
+    "rawSnippet": "orderId=791914844390901886 | 주문=\"아메리카노(연하게)\" (ICE) ➔ 매칭=\"ICE 아메리카노 (시그니처) (연하게) [MSI1001]\"",
+    "tossPluginVersion": "v3.6.8-universal",
+    "isPluginOutdated": false,
+    "tossPluginInstalledVersion": "3.6.8",
+    "needsTossPosRestart": false,
+    "soldOutAuditTimeline": [
+      "15:20:53 [테스트페이지-시럽추출] 슬롯=8번 시럽=\"딸기\" 목표=70ml 감지펄스=0(추정=0ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)"
+    ],
+    "soldOutAuditSummary": "15:20:53 [테스트페이지-시럽추출] 슬롯=8번 시럽=\"딸기\" 목표=70ml 감지펄스=0(추정=0ml) | 판정=유량미달·정체➔확인요망(수동테스트 자동품절 미발동)",
+    "isManualUpload": true,
+    "uploadTrigger": "MANUAL_UPLOAD"
+  },
+  "isManualUpload": true,
+  "uploadTrigger": "MANUAL_UPLOAD"
+}
