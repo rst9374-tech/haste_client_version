@@ -1,0 +1,9 @@
+[2026-12-27 04:31:00.757] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 핫패치 재기동 — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-27 04:31:02.125] [info]  [Toss Autopilot] 🛑 [즉시 중지 완료] 앱 종료(before-quit) — 토스 오토파일럿 및 브라우저가 즉시 종료되었습니다.
+[2026-12-27 06:53:19.497] [warn]  [🛑 TOSS UNPAID ORDER BLOCKED] orderId=792148897660619702 신용카드 결제 승인 전(미결제) 주문서 수신 차단 (paymentState=OPENED, unpaid=3300, paid=0, payments=0)
+[2026-12-27 06:53:23.627] [info]  [TOSS RAW ORDER] orderId=792148897660619702, orderKey=키오-001_220506df-bb29-4e86-afbe-9f9e72aae0f3, pluginVersion=v3.6.7-universal, totalPrice=3300, items=[{"name":"카라멜마끼아또","productNo":"18768933","category":"Coffee","count":1,"basePrice":3300,"optionPrice":0,"unitPrice":3300,"totalPrice":3300,"options":[{"optionName":"HOT","optionCode":"1958055","price":0,"quantity":1}]}]
+[2026-12-27 06:53:23.629] [info]  [TOSS PAYMENT DETAILS] orderId=792148897660619702, details={"approvedNo":"68740124","approvedAt":"2026-12-27 06:56:59","paymentKey":"HvvQrLbwu8qBmyN1i8t_u"}
+[2026-12-27 06:53:23.657] [info]  [TOSS ITEM RESOLVED] orderId=792148897660619702, item="카라멜마끼아또" (std="카라멜마끼아또", code=18768933) | rawOptions=[{"optionName":"HOT","optionCode":"1958055","price":0,"quantity":1}] ➔ resolved="HOT 카라멜마끼아또 (시그니처)" (GSH2005) steps={"step1":["CUP","HOT"],"step2":["COFFEE","60"],"step3":["HOT_MILK","240"],"step4":["카라멜","40"]}
+[2026-12-27 06:56:28.344] [error] [toss] event=order.failed status=failed stage=HARDWARE source=toss virtual=off mode=order orderId=792148897660619702 bill=792148897660619702 menuCount=1 canceledRemainingMenus=0 error=HW물리검증_실패:_컵_미거치_시간초과_(고객_컵_미투입_·_TimeoutError:_Timeout_has_occurred)
+[2026-12-27 06:56:28.347] [info]  [TOSS-REFUND-GUIDE] 제조 실패 미추출 환불 가이드 기록: 주문번호=792148897660619702, 메뉴="HOT 카라멜마끼아또 (시그니처)", 사유="컵 거치대 안착 미감지 · Step 3 (미추출)"
+[2026-12-27 06:56:28.356] [info]  [TOSS-REFUND-GUIDE] [미추출 환불 가이드 기록] 주문번호=792148897660619702 메뉴=카라멜마끼아또(HOT) 1개 사유=컵 거치대 안착 미감지 · Step 3 (미추출)
