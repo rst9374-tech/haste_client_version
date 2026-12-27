@@ -1,0 +1,20 @@
+{
+  "category": "HARDWARE_DISCONNECTED",
+  "title": "급수압력 부족(76) · 급수 압력 부족(WMF 76 / 9076) [자동 재부팅 1회 실행 후 물리 점검 필요]",
+  "rootCause": "[1단계 주문서⟷레시피 확인] 토스 키오스크 주문('아메리카노' · ICE)과 머신 레시피('ICE 아메리카노 (시그니처)')가 정상 일치합니다.\n[3단계 하드웨어/통신 스텝 정밀 원인 및 자동복구 결과] 온수/정수 급수(251/280)는 정상 완료되었으나, Step 4 제조 중 구커번 순정 시퀀스(clearError ➔ 4초 대기 ➔ restart, 1회 상한 락)로 자동 재부팅을 실행했으나 물리적 원인(급수 압력 부족(Error 76))이 해소되지 않아 추출이 중단되었습니다.",
+  "actionGuide": "1) 커피머신(WMF) 원수 급수 밸브가 완전히 열려 있는지 확인해 주세요.\n2) 급수 압력 및 하단 정수 필터 상태를 점검한 뒤 릴리 화면 [상태 ➔ 재연결] 또는 재부팅을 진행해 주세요.\n[토스 플러그인 수동 업데이트 필요] 토스 개발자센터에서 v3.6.9 수동 업데이트가 필요합니다. 현재 매장은 이전 플러그인(v3.6.7-universal)으로 동작 중이며, 수동 업데이트 완료 후 토스 POS를 재실행해 주세요.",
+  "severity": "CRITICAL",
+  "isSoftwareBug": false,
+  "analyzedAt": "2026-12-27T10:49:02.282Z",
+  "intelligenceVersion": "v3.3.3r51-AI-LV33",
+  "details": {
+    "failedComponent": "WMF 커피머신 (급수 압력 부족(WMF 76 / 9076) / 자동 재부팅=실행됨)",
+    "flowTarget": 280,
+    "flowCurrent": 251,
+    "rawSnippet": "errorCode=76 info=new_Error errorText=9076_수압이_부족합니다._차단_콕을_여십시오. time=1798367973 errorType=ClearAndReboot",
+    "tossPluginVersion": "v3.6.7-universal",
+    "isPluginOutdated": true,
+    "tossPluginInstalledVersion": "3.6.9",
+    "needsTossPosRestart": true
+  }
+}
